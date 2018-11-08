@@ -1,7 +1,7 @@
 Welcome to the concealx wiki!
 
 
-# ConCeal X - CCX Sense
+# ConCeal Network
 Work In Progress by The Circle Team
 
 For testing purposes only.
