@@ -1,5 +1,3 @@
-# Wallets
-
 > The Conceal Wallet is like a bank account to store your coins.
 
 An important thing to understand is that wallets are simply a secure way to look at the blockchain that belong to you so you can view your records and transactions. Think of it like Gmail, where your wallet is your Gmail login and password, but you’re not actually storing the emails yourself, you’re simply accessing it. Your tokens and transactions are saved on a blockchain, which is distributed across a vast network. So it’s always there, no matter if you lose your wallet. You just won’t be able to access or do anything with the tokens without your wallet.
