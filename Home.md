@@ -1,11 +1,11 @@
 # Getting Started with Conceal
 
-Conceal.Network is a decentralized blockchain bank, with deposits and investments paying interest rates, without the involvement of financial institutions, powered by 100% open source code.
+Conceal is a decentralized blockchain bank, with deposits and investments paying interest rates, without the involvement of financial institutions, powered by 100% open source code.
 
 This is the main source of documentation for users of Conceal Cryptocurrency. For more information on the project, please visit our website.
 
 ## Wallets
-There are several ways to get started with the Conceal. However, all of them require the creation of a wallet. The Conceal Wallet is like a bank account to store your coins. [This guide](Wallets) will go through the three major wallets and how to use them.
+There are several ways to get started with Conceal. However, all of them require the creation of a wallet. The Conceal Wallet is like a bank account to store your coins. [This guide](Wallets) will go through the three major wallets and how to use them.
 
 ## Banking
 Deposits and Investments are two of the pillars of the Conceal Cryptocurrency and [this guide](Banking) will go through the process of setting up a new wallet and creating your first deposit or investment.
