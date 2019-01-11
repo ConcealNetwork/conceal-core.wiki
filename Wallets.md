@@ -11,7 +11,7 @@ If you only want to receive funds, then all you need is a paper wallet. You will
 ## Command Line Wallet (CLI)
 ![](images/wallets-cli.JPG)
 
-The command line wallet is a wallet that requires you to enter commands for it to work. The CLI wallet, as the command line wallet is known, is the most stable of all the wallets, and is available for most major platforms. The only limitation is that deposits and investments are only supported on the GUI wallet. [Download the wallet here](https://github.com/ConcealNetwork/conceal-core/releases) .
+The command line wallet is a wallet that requires you to enter commands for it to work. The CLI wallet, as the command line wallet is known, is the most stable of all the wallets, and is available for most major platforms. The only limitation is that deposits and investments are only supported on the GUI wallet. [Download the CLI wallet here](https://github.com/ConcealNetwork/conceal-core/releases) .
 
 ## Graphical Wallet (GUI)
 ![](images/banking-step1.JPG)
