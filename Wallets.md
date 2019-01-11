@@ -2,11 +2,11 @@
 
 An important thing to understand is that wallets are simply a secure way to look at the blockchain that belong to you so you can view your records and transactions. Think of it like Gmail, where your wallet is your Gmail login and password, but you’re not actually storing the emails yourself, you’re simply accessing it. Your tokens and transactions are saved on a blockchain, which is distributed across a vast network. So it’s always there, no matter if you lose your wallet. You just won’t be able to access or do anything with the tokens without your wallet.
 
-Every Wallet has its own unique address and each wallet you create will give you an address. There are three ways you can create a wallet and its associate address.
+Every Wallet has its own unique address and each wallet you create will give you an address. There are three ways you can create a wallet and its associated address.
 
 ## Paper Wallet
 
-If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at [here](https://paperwallet.iwmi.org).
+If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at [here](https://paperwallet.conceal.network).
 
 ## Command Line Wallet (CLI)
 
