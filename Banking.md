@@ -1,4 +1,4 @@
-Deposits and Investments form the backbone of the Conceal ecosystem, providing users with an egalitarian form of staking that earns interests on locked funds. 
+## Deposits and Investments form the backbone of the Conceal ecosystem, providing users with an egalitarian form of staking that earns interests on locked funds. 
 
 > **Important:** Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
 
