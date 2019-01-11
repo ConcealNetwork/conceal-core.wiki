@@ -4,7 +4,4 @@ With the CLI wallet or the GUI wallet, you can optimize your wallet to send larg
 
 The process of optimizing your wallet takes all your small incoming transactions and combines them into bigger ones by sending them to yourself. It is akin to replacing a handful of small currency bills with a single larger one. Once the process is complete you will be able to send larger transactions.
 
-Important:
-
-
-Wallets used by service providers like Exchanges should schedule regular optimizations and run `optimize_all` consecutively until outputs are less than 100.
+Important: Wallets used by service providers like Exchanges should schedule regular optimizations and run optimizations consecutively until outputs are less than 100.
