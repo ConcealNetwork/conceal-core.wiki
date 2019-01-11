@@ -1,6 +1,6 @@
 In the GUI wallet, the command to optimize the wallet is found under Settings > Optimize Wallet
 
-![](images\gui-optimize.JPG)
+![](images/gui-optimize.JPG)
 
 The value you see in the window is the total number of outputs in your wallet. The more outputs in your wallet, the more optimization your wallet will need to send large transactions. If you have less than 100 outputs, then you do not need to optimize your wallet.
 
