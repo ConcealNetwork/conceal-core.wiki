@@ -6,10 +6,10 @@
 A deposit allows you to lock funds for a specific period and earn interest. The minimum period for a deposit is one week and the maximum is one year (52 weeks). Interest rates increase from 0.0698% for a one-week deposit to 4.1% for a one-year (52-week) deposit. The longer you lock, the more interest you earn. (A week is represented on the blockchain as 5040 blocks).
 
 ## What is an Investment?
-Investments provide higher interest returns for longer term holders. Investments require a minimum of 50000 CCX. With rates starting at 1.4545% for 1 quarter and rising to 36% for 20 quarters. In addition, the more you lock, the higher the interest.
+Investments provide higher interest returns for long-term holders and require a minimum of 50000 CCX. With rates starting at 1.4545% for 1 quarter and as high as 36% for 20 quarters. In addition, the more you lock, the higher the interest.
 
 ## Creating a Deposit/Investment
-Deposits and Investments can only be created from the GUI Wallet. If you haven't aleadry done so, install it, and create a new wallet.
+Deposits and Investments can only be created from the GUI Wallet. If you haven't already done so, install it, and create a new wallet.
 
 ### Step 1
 Ensure that you have sufficient funds to create a deposit. In the case of an Investment you will need a **minimum of 50000 CCX**. Then, in the GUI Wallet, click on **Banking** from the left hand menu or, the **Deposit** button in the center, or the icon in the Deposits stats box.
