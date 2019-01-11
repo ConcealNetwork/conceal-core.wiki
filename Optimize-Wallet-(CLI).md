@@ -36,6 +36,9 @@ Total outputs: 396
 Total optimization rounds: 3
 ```
 
+Wallets used by service providers like Exchanges should schedule regular optimizations and run `optimize_all` consecutively until outputs are less than 100.
+
+
 **Always use the latest version of concealwallet**
 
 
