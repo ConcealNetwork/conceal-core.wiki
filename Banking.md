@@ -7,7 +7,7 @@ Interest rates increase from 0.698% for a one-week deposit to 4.1% for a one-yea
 
 Investments provide higher interest returns for longer term holders. Investments require a minimum of 50000 CCX. With rates starting at 1.4545% for 1 quarter and rising to 36% for 20 quarters.
 
-Important: Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
+> **Important:** Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
 
 ## Creating a Deposit/Investment
 
