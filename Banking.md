@@ -3,8 +3,7 @@
 > **Important:** Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
 
 ## What is a Deposit?
-Lock deposits in for as little as a week or as long as a year. A week is represented on the blockchain as 5040 blocks.
-Interest rates increase from 0.698% for a one-week deposit to 4.1% for a one-year (52-week) deposit. The longer you lock, the more interest you earn.
+A deposit allows you to lock funds for a specific period and earn interest. The minimum period for a deposit is one week and the maximum is one year (52 weeks). Interest rates increase from 0.0698% for a one-week deposit to 4.1% for a one-year (52-week) deposit. The longer you lock, the more interest you earn. (A week is represented on the blockchain as 5040 blocks).
 
 ## What is an Investment?
 Investments provide higher interest returns for longer term holders. Investments require a minimum of 50000 CCX. With rates starting at 1.4545% for 1 quarter and rising to 36% for 20 quarters. In addition, the more you lock, the higher the interest.
