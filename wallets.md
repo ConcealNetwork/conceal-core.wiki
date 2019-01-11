@@ -8,16 +8,16 @@ Every Wallet has its own unique address and each wallet you create will give you
 
 ## Paper Wallet
 
-If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at https://paperwallet.conceal.network.
+If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at [here](https://paperwallet.iwmi.org).
 
 ## Command Line Wallet (CLI)
 
-The command line wallet is a wallet that requires you to enter enter commands for it to work. The CLI wallet, as the command line wallet is known, is the most stable of all the wallets, and is available for most major platforms. The only limitation is that deposits and investments are only supported on the GUI wallet.
+The command line wallet is a wallet that requires you to enter commands for it to work. The CLI wallet, as the command line wallet is known, is the most stable of all the wallets, and is available for most major platforms. The only limitation is that deposits and investments are only supported on the GUI wallet. [Download](https://github.com/ConcealNetwork/conceal-core/releases)
 
 ## Graphical Wallet (GUI)
 
-Most users prefer to use a wallet with a graphical user interface (GUI). The Conceal Wallet is available on Windows, Ubuntu, and macOS. With the GUI wallet you can use every feature of the Conceal Cryptocurrency, including deposits and investments.
+Most users prefer to use a wallet with a graphical user interface (GUI). The Conceal Wallet is available on Windows, Ubuntu, and macOS. With the GUI wallet, you can use every feature of the Conceal Cryptocurrency, including deposits and investments. [Download](https://github.com/ConcealNetwork/conceal-wallet/releases)
 
 ## Web Wallet 
 
-There is a web wallet in developement which will be available in beta shortly.
+There is a web wallet in development which will be available in beta shortly.
