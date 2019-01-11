@@ -13,24 +13,32 @@ Important: Once you create a deposit or an investment, the funds will remain loc
 
 Deposits and Investments can only be created from the GUI Wallet. If you haven't aleadry done so, install it, and create a new wallet.
 
-Step 1
+### Step 1
 
 Ensure that you have sufficient funds to create a deposit. In the case of an Investment you will need a minimum of 50000 CCX. Then, in the GUI Wallet, click on Banking from the left hand menu or, the Deposit button in the center, or the icon in the Deposits stats box.
 
 ![](images/banking-step1.JPG)
 
-Step 2
+### Step 2
 
 You are now in the Banking screen of the GUI Wallet. The wallet defaults to deposits, and you will see options for deposits first. If you want to make an investment, click on the New Investment tab. 
 
-Step 3
+![](banking-step2.JPG)
 
-Enter the amount you would like to deposit/invest, followed by the duration. The graph and the stats will update to show your expeced interest earning for the values you set. Click Create New Deposit/Investment once you are ready proceed. In the example below, I am creating a 10 CCX deposit for 2 weeks.
+### Step 3
 
-Step 4
+Enter the amount you would like to deposit/invest, followed by the duration. The graph and the stats will update to show your expected interest earning for the values you set. Click Create New Deposit/Investment once you are ready proceed. In the example below, I am creating a 10 CCX deposit for 2 weeks.
+
+![](banking-step3.JPG)
+
+### Step 4
 
 Once you click you will get a prompt asking for confirmation. Please remember that your funds will be locked for the duration of the deposit/investment. Click OK to proceed or Cancel to change your values.
 
-Step 5
+![](banking-step4.JPG)
+
+### Step 5
 
 If you proceed with the deposit/investment, assuming there are sufficient funds, you will be taken to the transaction history screen which will show you the transaction.
+
+![](banking-step5.JPG)
