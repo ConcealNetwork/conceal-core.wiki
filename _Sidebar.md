@@ -1,6 +1,8 @@
 [Home](Home)
 
 - [Banking](Banking)
+  - Deposits
+  - Investments
 
 - [Wallets](Wallets)
   - Paper Wallet
