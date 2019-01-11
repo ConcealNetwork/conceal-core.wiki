@@ -10,9 +10,6 @@ There are several ways to get started with the Conceal. However, all of them req
 ## Banking
 Deposits and Investments are two of the pillars of the Conceal Cryptocurrency and this guide will go through the process of setting up a new wallet and creating your first deposit or investment.
 
-## Exchanges
-You can buy and sell CCX (The Conceal Cryptocurrency) on the exchanges that list Conceal. This guide will look at the basics of trading on an exchange and how to deposit and withdraw. 
-
 ## Security 
 It is very important that you secure your funds and take every single measure possible to ensure the safety if your currency. This guide will go through some of the basic security measures every user should take.
 
