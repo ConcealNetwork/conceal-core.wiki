@@ -6,7 +6,7 @@ Every Wallet has its own unique address and each wallet you create will give you
 
 ## Paper Wallet
 
-If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at [here](https://paperwallet.conceal.network). The Paper wallet will give you a wallet address and your private keys.
+If you only want to receive funds, then all you need is a paper wallet. You will not be able to send or spend funds until you use one of the three wallets below. You can create a paper wallet at [here](https://paperwallet.conceal.network). The Paper wallet will give you a wallet address and your private keys. Always take whatever steps you can to keep your keys and funds [safe and secure](Security).
 
 ## Command Line Wallet (CLI)
 ![](images/wallets-cli.JPG)
