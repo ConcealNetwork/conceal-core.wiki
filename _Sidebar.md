@@ -3,6 +3,10 @@
 - [Banking](Banking)
 
 - [Wallets](Wallets)
+  - Paper Wallet
+  - CLI Wallet
+  - GUI Wallet
+  - Web Wallet
 
 - [Wallet Optimization](Wallet-Optimization) 
   - [CLI Optimization](Optimize-Wallet-(CLI))
