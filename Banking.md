@@ -1,7 +1,5 @@
 ## Deposits and Investments form the backbone of the Conceal ecosystem, providing users with an egalitarian form of staking that earns interests on locked funds. 
 
-> **Important:** Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
-
 ## What is a Deposit?
 A deposit allows you to lock funds for a specific period and earn interest. The minimum period for a deposit is one week and the maximum is one year (52 weeks). Interest rates increase from 0.0698% for a one-week deposit to 4.1% for a one-year (52-week) deposit. The longer you lock, the more interest you earn. (A week is represented on the blockchain as 5040 blocks).
 
@@ -35,3 +33,5 @@ Once you click you will get a prompt asking for confirmation. Please remember th
 If you proceed with the deposit/investment, assuming there are sufficient funds, you will be taken to the transaction history screen which will show you the transaction.
 
 ![](images/banking-step5.JPG)
+
+### Important: Once you create a deposit or an investment, the funds will remain locked for the duration you select. You will only have access to the funds and the interest when the deposit (or investment unlocks).
