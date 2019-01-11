@@ -1,3 +1,3 @@
-Home
-- Banking
-- Wallets
+[Home](Getting Started)
+- [Banking](Banking)
+- [Wallets](Wallets)
