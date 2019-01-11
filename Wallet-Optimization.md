@@ -6,4 +6,4 @@ The process of optimizing your wallet takes all your small incoming transactions
 
 Instructions for the [CLI wallet](Optimize-Wallet-(CLI))
 
-Important: Wallets used by service providers like Exchanges should schedule regular optimizations and run optimizations consecutively until outputs are less than 100.
+> ### Important: Wallets used by service providers like Exchanges should schedule regular optimizations and run optimizations consecutively until outputs are less than 100.
