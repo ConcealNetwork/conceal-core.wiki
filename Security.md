@@ -12,7 +12,4 @@ It might be a bit of a hassle to dig it up every time you want to login to trade
 ### Enable two-factor authentication (2FA)
 This is the first thing anyone investing should immediately enable after you register on an exchange, or any location where you store your tokens. All exchanges have this option, so enable it! 2FA ensures that even if your login and password is compromised, hackers cannot get into your account unless they also enter a time-sensitive 6 digit code, that only you can access on your phone.
 
-### Invest what you can afford to lose
-Cryptocurrencies are a brand new asset class, as well as a brand new market. It’s an ultra-high risk investment, and you should invest with the mindset that the money you put in could very well be worthless one day. So don’t invest more than what you can afford to lose.
-
 This is not an exhaustive list but should be the very minimum of what you should be doing to secure your funds.
