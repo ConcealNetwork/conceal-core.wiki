@@ -8,7 +8,7 @@ This is the main source of documentation for users of Conceal Cryptocurrency. Fo
 There are several ways to get started with the Conceal. However, all of them require the creation of a wallet. The Conceal Wallet is like a bank account to store your coins. [This guide](Wallets) will go through the three major wallets and how to use them.
 
 ## Banking
-Deposits and Investments are two of the pillars of the Conceal Cryptocurrency and [This guide](Banking) will go through the process of setting up a new wallet and creating your first deposit or investment.
+Deposits and Investments are two of the pillars of the Conceal Cryptocurrency and [this guide](Banking) will go through the process of setting up a new wallet and creating your first deposit or investment.
 
 ## Security 
 It is very important that you secure your funds and take every single measure possible to ensure the safety if your currency. This guide will go through some of the basic security measures every user should take.
