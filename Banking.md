@@ -17,6 +17,8 @@ Step 1
 
 Ensure that you have sufficient funds to create a deposit. In the case of an Investment you will need a minimum of 50000 CCX. Then, in the GUI Wallet, click on Banking from the left hand menu or, the Deposit button in the center, or the icon in the Deposits stats box.
 
+![](images/banking-step1.JPG)
+
 Step 2
 
 You are now in the Banking screen of the GUI Wallet. The wallet defaults to deposits, and you will see options for deposits first. If you want to make an investment, click on the New Investment tab. 
