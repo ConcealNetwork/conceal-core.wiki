@@ -1,3 +1,6 @@
-[Home](https://github.com/ConcealNetwork/conceal-core/wiki)
+[Home](Home)
+
 - [Banking](Banking)
 - [Wallets](Wallets)
+ - [Optimization](Wallet-Optimization) 
+- [Security](Security)
