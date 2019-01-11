@@ -5,9 +5,6 @@ Conceal.Network is a decentralized blockchain bank, with deposits and investment
 This is the main source of documentation for users of Conceal Cryptocurrency. For more information on the project, please visit our website.
 
 ## Wallets
-
-> The Conceal Wallet is like a bank account to store your coins.
-
 There are several ways to get started with the Conceal. However, all of them require the creation of a wallet. The Conceal Wallet is like a bank account to store your coins. This guide will go through the three major wallets and how to use them.
 
 ## Banking
