@@ -1,6 +1,11 @@
 [Home](Home)
 
 - [Banking](Banking)
+
 - [Wallets](Wallets)
-  - [Optimization](Wallet-Optimization) 
+
+- [Wallet Optimization](Wallet-Optimization) 
+  - [CLI Optimization](Optimize-Wallet-(CLI))
+  - [GUI Optimization](Optimize-Wallet-(GUI))
+
 - [Security](Security)
