@@ -145,23 +145,22 @@ Server root is the directory where RPC Wallet stores all its files. All relative
 
 To run RPC wallet as a service on Windows you have to do the following:
 
-1. Create a config file and place it in the same directory as your RPC wallet's executable resides in. 
+Create a config file and place it in the same directory as your RPC wallet's executable. 
+A note for Windows Users: In case the server root in the config file is not specified all paths should be ABSOLUTE. If you set server root you can use relative paths (relative to your server root);
 
-A note for Windows Users: In case the server root in config file is not specified all paths should be ABSOLUTE. If you set server root you can use relative paths (relative to your server root);
+Register your Conceal RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
 
-2. Register your Conceal RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
+```walletd.exe --register-service```
 
-> walletd.exe --register-service
+After you see the message about successful service registration you can run it in your Services panel.
 
-3. After you see the message about successful service registration you can run it in your Services panel.
-
-## Uninstall service (Windows only) 
+### Uninstall service (Windows only) 
 
 If you want to delete RPC wallet you have to unregister windows service first (if you have registered it before). Run as an ADMINISTRATOR:
 
- walletd.exe --unregister-service
+```walletd.exe --unregister-service```
 
-## Conceal RPC Wallet JSON RPC API 
+### Conceal RPC Wallet JSON RPC API 
 
 Conceal RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more. 
 Detailed description for every Conceal RPC Wallet API method can be found here: 
