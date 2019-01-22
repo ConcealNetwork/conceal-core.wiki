@@ -12,15 +12,15 @@ To start using the RPC wallet, first generate a wallet container. The container 
 
 To generate a new container, run the following command:
 
-'''./walletd --container-file=<your-container> --container-password=<your-password> --generate-container'''
+```./walletd --container-file=<your-container> --container-password=<your-password> --generate-container```
 
-'''<your-container>''' is the container file name and the path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet
+```<your-container>``` is the container file name and the path to it (relative or absolute); the path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet
 
-'''<your-password>''' is the secret password for the new wallet file
+```<your-password>``` is the secret password for the new wallet file
 
-'''--generate-container''' option tells RPC wallet to generate container file and exit.
+```--generate-container``` option tells RPC wallet to generate container file and exit.
 
-Note: if '''<mycontainer>''' exists Conceal RPC Wallet will show you the notification and will ask you to provide a different name.
+Note: if ```<your-container>``` exists Conceal RPC Wallet will show you the notification and will ask you to provide a different name.
 
 If the operation was successful, you will get a corresponding message with your new Conceal address. At the same time, the Conceal RPC Wallet will save your container on the local disk (in the same folder where Conceal RPC Wallet is located) and shut down.
 
@@ -39,7 +39,7 @@ The default Conceal daemon RPC port is 16000.
 
 Use the following command to start Conceal RPC Wallet with a remote connection: 
 
-'''./walletd --container-file=<your-container> --container-password=<your-password> --daemon-address=<remote_ip> --daemon-port=16000'''
+```./walletd --container-file=<your-container> --container-password=<your-password> --daemon-address=<remote_ip> --daemon-port=16000```
 
 Note: Conceal daemon (conceald) should be running and synchronized when starting the RPC wallet in a remote connection mode.
 
@@ -47,11 +47,11 @@ Note: Conceal RPC Wallet will still provide some functionality even if the daemo
 
 ### Start an in-process node
 
-You can also start Conceal RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Conceal network inside Conceal RPC Wallet. You don't have to download or install anything besides Conceal RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance. However, for high performance requirements, please follow connect to a seprate daemon.
+You can also start Conceal RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Conceal network inside Conceal RPC Wallet. You don't have to download or install anything besides Conceal RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance. However, for high-performance requirements, please follow connect to a separate daemon.
 
-Use the following command to start Conceal RPC Wallet with an in-process node
+Use the following command to start the Conceal RPC Wallet with an in-process node:
 
-''' ./walletd --container-file=<your-container> --container-password=<your-password> --local '''
+```./walletd --container-file=<your-container> --container-password=<your-password> --local```
 
 ### Configuration
 
