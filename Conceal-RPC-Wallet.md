@@ -51,17 +51,17 @@ You can also start Conceal RPC Wallet with an in-process node. This allows you t
 
 Use the following command to start the Conceal RPC Wallet with an in-process node:
 
-```./walletd --container-file=<your-container> --container-password=<your-password> --local```
+> ./walletd --container-file=<your-container> --container-password=<your-password> --local
 
 ### Configuration
 
 To configure RPC wallet you can use both command line and config file. Config file allows you to configure your settings only once and use "--config" option further. The command below launches Conceal RPC Wallet with a specific config file:
 
- $ ./walletd --config=/home/Downloads/myconfig.conf
+> ./walletd --config=/myconfig.conf
 
 To get help on available options run:
 
- $ ./walletd -h
+> ./walletd -h
 
 Please note, Conceal RPC Wallet config file may consist only of these options:
 
