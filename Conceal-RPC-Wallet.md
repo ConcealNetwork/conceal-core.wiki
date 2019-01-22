@@ -1,6 +1,6 @@
 The Conceal RPC Wallet is an HTTP server which provides a JSON 2.0 RPC interface for Conceal payment operations and address management. The Conceal RPC Wallet allows you to accept incoming payments, generate an address for each user via Conceal RPC Wallet JSON RPC API etc. 
 
-## Download
+## Download the wallet
  
 To start the integration process you should first download the lastest Conceal RPC Wallet, you can find it here: https://github.com/concealnetwork/conceal-core/releases
 
@@ -24,36 +24,36 @@ Note: if '''<mycontainer>''' exists Conceal RPC Wallet will show you the notific
 
 If the operation was successful, you will get a corresponding message with your new Conceal address. At the same time, the Conceal RPC Wallet will save your container on the local disk (in the same folder where Conceal RPC Wallet is located) and shut down.
 
-## Start Conceal RPC Wallet
+## Starting the RPC Wallet
 
 There are two ways to start Conceal RPC Wallet: 
 
-=== Start with a remote connection to the Daemon ===
+### Start with a remote connection to the Daemon
 
-Remote connection allows you to bind your Conceal RPC Wallet to a remote Conceal daemon (Conceald). You may establish Conceal daemon on both local and remote machines and connect to. Such type of connection allows you to start Conceal RPC Wallet on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
+The remote connection allows you to bind your Conceal RPC Wallet to a Conceal daemon. The conceal daemon you connect to could be on a remote node or the local server. A common method is to run the Conceal daemon on one server, and the RPC wallet on another. 
 
-* For local daemons use localhost or 127.0.0.1 as an IP address.
-* For remote daemons specify the remote daemon's IP address.
+** For local daemons use localhost or 127.0.0.1 as an IP address.
+ For remote daemons specify the remote daemon's IP address.**
 
-Default Conceal daemon ports are 15000 and 16000. 
+The default Conceal daemon RPC port is 16000. 
 
 Use the following command to start Conceal RPC Wallet with a remote connection: 
 
- $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=32347
+'''./walletd --container-file=<your-container> --container-password=<your-password> --daemon-address=<remote_ip> --daemon-port=16000'''
 
-Note: Conceal daemon (Conceald) should be running at the moment RPC wallet is starting in a remote connection mode.
+Note: Conceal daemon (conceald) should be running and synchronized when starting the RPC wallet in a remote connection mode.
 
-Note: Conceal RPC Wallet will still provide some functionality even if Daemon server fails. For example, you will be able to generate addresses for your users.
+Note: Conceal RPC Wallet will still provide some functionality even if the daemon server fails. For example, you will be able to generate addresses for your users.
 
-=== Start as in-process node ===
+### Start an in-process node
 
-You can also start Conceal RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Conceal network inside Conceal RPC Wallet. You don't have to download or install anything besides Conceal RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance.
+You can also start Conceal RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Conceal network inside Conceal RPC Wallet. You don't have to download or install anything besides Conceal RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance. However, for high performance requirements, please follow connect to a seprate daemon.
 
 Use the following command to start Conceal RPC Wallet with an in-process node
 
-$ ./walletd --container-file=<mycontainer> --container-password=<mypass> --local
+''' ./walletd --container-file=<your-container> --container-password=<your-password> --local '''
 
-=== Configure Conceal RPC Wallet ===
+### Configuration
 
 To configure RPC wallet you can use both command line and config file. Config file allows you to configure your settings only once and use "--config" option further. The command below launches Conceal RPC Wallet with a specific config file:
 
