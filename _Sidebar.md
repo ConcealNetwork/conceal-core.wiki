@@ -15,3 +15,5 @@
   - [GUI Optimization](Optimize-Wallet-(GUI))
 
 - [Security](Security)
+
+- [RPC Wallet](Conceal-RPC-Wallet)
