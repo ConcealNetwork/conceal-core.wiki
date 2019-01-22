@@ -12,11 +12,11 @@ To start using the RPC wallet, first generate a wallet container. The container 
 
 To generate a new container, run the following command:
 
-> ./walletd --container-file=**your-container** --container-password=<your-password> --generate-container
+> ./walletd --container-file=**your-container** --container-password=**your-password** --generate-container
 
 **your-container** is the container file name and the path to it (relative or absolute); the path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet.
 
-<your-password> is the secret password for the new wallet file.
+**your-password** is the secret password for the new wallet file.
 
 **--generate-container** option tells RPC wallet to generate container file and exit.
 
@@ -39,7 +39,7 @@ The default Conceal daemon RPC port is 16000.
 
 Use the following command to start Conceal RPC Wallet with a remote connection: 
 
-> ./walletd --container-file=<your-container> --container-password=<your-password> --daemon-address=<remote_ip> --daemon-port=16000
+> ./walletd --container-file=**your-container** --container-password=**your-password** --daemon-address=<remote_ip> --daemon-port=16000
 
 Note: Conceal daemon (conceald) should be running and synchronized when starting the RPC wallet in a remote connection mode.
 
@@ -51,7 +51,7 @@ You can also start Conceal RPC Wallet with an in-process node. This allows you t
 
 Use the following command to start the Conceal RPC Wallet with an in-process node:
 
-> ./walletd --container-file=<your-container> --container-password=<your-password> --local
+> ./walletd --container-file=**your-container** --container-password=**your-password** --local
 
 ### Configuration
 
@@ -65,77 +65,54 @@ To get help on available options run:
 
 Please note, Conceal RPC Wallet config file may consist only of these options:
 
-{| cellspacing="0" cellpadding="5" border="1"
-! Option
-! Description
-! Config Example
-! Console Example
-|-
-| bind-address
-| Which address to bind Conceal RPC Wallet to. Default value is 0.0.0.0
-| bind-address = 127.0.0.1
-| --bind-address=127.0.0.1
-|-
-| bind-port
-| Which port to bind Conceal RPC Wallet to. Default value is 8070
-| bind-port = 8071
-| --bind-port=8071
-|-
-| daemon-address
-| Conceal daemon (Conceald) address for remote daemon connection infrastructure
-| daemon-address = 127.0.0.1
-| --daemon-address=127.0.0.1
-|- 
-| daemon-port
-| Conceal daemon (Conceald) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
-| daemon-port = 32347
-| --daemon-port=32347
-|-
-| container-file
-| '''Mandatory'''. Your container's file name
-| container-file = mycontainer
-| --container-file=mycontainer
-|-
-| container-password
-| '''Mandatory'''. Your container's password
-| container-password = mypassword
-| --container-password=mypassword
-|- 
-| log-file
-| A name of log file that you want to use for logging. Default is walletd.log
-| log-file = mylog.log
-| --log-file=mylog.log
-|- 
-| server-root
-| Working directory that you wish to use for Conceal RPC Wallet. Default is current working directory.
-| server-root = /home/Downloads/RPCWallet
-| --server-root=/home/Downloads/RPCWallet
-|-
-| log-level
-| Level of logging. Default is 1. 
-| log-level = 2
-| --log-level=2
-|-
-| testnet
-| Allows you to run Conceal RPC Wallet in testnet. 
-| testnet = no
-| --testnet=no
-|-
-| local
-| Option that allows you to start Conceal RPC Wallet as an in-process node
-| local
-| --local
-|}
+bind-address
+Which address to bind Conceal RPC Wallet to. Default value is 0.0.0.0
+bind-address = 127.0.0.1
+
+bind-port
+Which port to bind Conceal RPC Wallet to. Default value is 8070
+bind-port = 8071
+
+daemon-address
+Conceal daemon (Conceald) address for remote daemon connection infrastructure
+daemon-address = 127.0.0.1
+ 
+daemon-port
+Conceal daemon (Conceald) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
+daemon-port = 32347
+
+container-file
+**Mandatory**. Your container's file name
+container-file = mycontainer
+
+container-password
+**Mandatory**. Your container's password
+container-password = mypassword
+ 
+log-file
+A name of log file that you want to use for logging. Default is walletd.log
+log-file = mylog.log
+ 
+server-root
+Working directory that you wish to use for Conceal RPC Wallet. Default is current working directory.
+server-root = /home/conceal-core/wallet
+
+log-level
+Level of logging. Default is 1. 
+log-level = 2
+
+local
+Option that allows you to start Conceal RPC Wallet as an in-process node
+local
 
 
-Here's an example of a config file:
+An example config file:
 
- $ cat rpc_wallet.conf 
- container-file = mycontainer
- container-password = mypassword
- daemon-port = 8091
- bind-port = 8050
- testnet = no
+container-file = your-contain
+container-password = your-password
+daemon-port = 16000
+bind-port = 8070
+testnet = no
 
 You may specify Conceal config directly through console arguments. Here's the same example as above in console: 
 
@@ -144,10 +121,9 @@ You may specify Conceal config directly through console arguments. Here's the sa
 Note: config file's path is relative to current working directory, not server root.
 
 Note: options "container-file" and "container-password" should ALWAYS be set (in either command line or config file mode).
-
 Note: "container-file" and "log-file" options are relative to "server-root". "server-root" default is the current working directory.
 
-== Run Conceal RPC Wallet ==
+## Run Conceal RPC Wallet ==
 
 Conceal RPC wallet can be started in both daemon and console modes. 
 
@@ -157,7 +133,7 @@ Conceal RPC wallet can be started in both daemon and console modes.
 
 Conceal RPC wallet starts in console mode by default.
 
-=== Start as daemon (UNIX only) ===
+### Start as daemon (UNIX only) ===
 
 To start RPC wallet as daemon just set "--daemon" (or short "-d") option.
 
@@ -167,7 +143,7 @@ Note: it's a common practice for daemons to set server root directory.
 
 Server root is the directory where RPC Wallet stores all its files. All relative paths in RPC Wallet configuration are relative to the server root directory.
 
-=== Start as service (Windows only) ===
+### Start as service (Windows only) ===
 
 To run RPC wallet as a service on Windows you have to do the following:
 
@@ -181,15 +157,14 @@ A note for Windows Users: In case the server root in config file is not specifie
 
 3. After you see message about successful service registration you can run it in your Services panel.
 
-=== Uninstall service (Windows only) ===
+## Uninstall service (Windows only) ===
 
 If you want to delete RPC wallet you have to unregister windows service first (if you have registered it before). Run as an ADMINISTRATOR:
 
  walletd.exe --unregister-service
 
-== Conceal RPC Wallet JSON RPC API ==
+## Conceal RPC Wallet JSON RPC API 
 
 Conceal RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more. 
-
-Detailed description for every Conceal RPC Wallet API method can be found here: [[RPC Wallet API]]
+Detailed description for every Conceal RPC Wallet API method can be found here: 
 
