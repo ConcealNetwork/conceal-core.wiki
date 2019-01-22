@@ -90,11 +90,11 @@ container-password
 container-password = mypassword
  
 log-file
-A name of log file that you want to use for logging. Default is walletd.log
+A name of the log file that you want to use for logging. Default is walletd.log
 log-file = mylog.log
  
 server-root
-Working directory that you wish to use for Conceal RPC Wallet. Default is current working directory.
+The working directory that you wish to use for Conceal RPC Wallet. The default is current working directory.
 server-root = /home/conceal-core/wallet
 
 log-level
@@ -103,7 +103,8 @@ log-level = 2
 
 local
 An option that allows you to start Conceal RPC Wallet as an in-process node
-local```
+local
+```
 
 #### An example config file:
 
@@ -115,7 +116,7 @@ testnet = no```
 
 You may specify Conceal config directly through console arguments. Here's the same example as above in console: 
 
->./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070 --testnet=no
+```./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070 --testnet=no```
 
 Note: config file's path is relative to the current working directory, not server root.
 
