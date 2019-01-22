@@ -65,33 +65,33 @@ To get help on available options run:
 
 Please note, Conceal RPC Wallet config file may consist only of these options:
 
-bind-address
-Which address to bind Conceal RPC Wallet to. Default value is 0.0.0.0
-bind-address = 127.0.0.1
+> bind-address
+> Which address to bind Conceal RPC Wallet to. Default value is 0.0.0.0
+> bind-address = 127.0.0.1
 
-bind-port
-Which port to bind Conceal RPC Wallet to. Default value is 8070
-bind-port = 8071
+> bind-port
+> Which port to bind Conceal RPC Wallet to. Default value is 8070
+> bind-port = 8071
 
-daemon-address
-Conceal daemon (Conceald) address for remote daemon connection infrastructure
-daemon-address = 127.0.0.1
- 
-daemon-port
-Conceal daemon (Conceald) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
-daemon-port = 32347
+> daemon-address
+> Conceal daemon (Conceald) address for remote daemon connection infrastructure
+> daemon-address = 127.0.0.1
+>  
+> daemon-port
+> Conceal daemon (Conceald) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
+> daemon-port = 32347
 
-container-file
-**Mandatory**. Your container's file name
-container-file = mycontainer
+> container-file
+> **Mandatory**. Your container's file name
+> container-file = mycontainer
 
-container-password
-**Mandatory**. Your container's password
-container-password = mypassword
- 
-log-file
-A name of log file that you want to use for logging. Default is walletd.log
-log-file = mylog.log
+> container-password
+> **Mandatory**. Your container's password
+> container-password = mypassword
+>  
+> log-file
+> A name of log file that you want to use for logging. Default is walletd.log
+> log-file = mylog.log
  
 server-root
 Working directory that you wish to use for Conceal RPC Wallet. Default is current working directory.
