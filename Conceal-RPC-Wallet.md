@@ -14,9 +14,9 @@ To generate a new container, run the following command:
 
 > ./walletd --container-file=<your-container> --container-password=<your-password> --generate-container
 
-**<your-container>** is the container file name and the path to it (relative or absolute); the path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet
+**<your-container>** is the container file name and the path to it (relative or absolute); the path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet.
 
-**<your-password>** is the secret password for the new wallet file
+**<your-password>** is the secret password for the new wallet file.
 
 **--generate-container** option tells RPC wallet to generate container file and exit.
 
