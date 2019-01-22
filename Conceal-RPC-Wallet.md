@@ -111,11 +111,12 @@ local ```
 container-password = your-password
 daemon-port = 16000
 bind-port = 8070
-testnet = no ```
+testnet = no 
+```
 
 You may specify Conceal config directly through console arguments. Here's the same example as above in console: 
 
-```./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070 --testnet=no ```
+```./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070 --testnet=no```
 
 Note: config file's path is relative to the current working directory, not server root.
 
