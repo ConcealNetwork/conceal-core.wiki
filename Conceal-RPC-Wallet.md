@@ -1,6 +1,6 @@
 The Conceal RPC Wallet is an HTTP server which provides a JSON 2.0 RPC interface for Conceal payment operations and address management. The Conceal RPC Wallet allows you to accept incoming payments, generate an address for each user via Conceal RPC Wallet JSON RPC API etc. 
 
-## Download Conceal RPC Wallet
+## Download
  
 To start the integration process you should first download the lastest Conceal RPC Wallet, you can find it here: https://github.com/concealnetwork/conceal-core/releases
 
