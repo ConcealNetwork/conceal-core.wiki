@@ -116,24 +116,22 @@ testnet = no
 
 You may specify Conceal config directly through console arguments. Here's the same example as above in console: 
 
- ./walletd --container-file=mycontainer --container-password=mypassword --daemon-port=32347 --bind-port=8050 --testnet=no
+>./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070 --testnet=no
 
-Note: config file's path is relative to current working directory, not server root.
+Note: config file's path is relative to the current working directory, not server root.
 
-Note: options "container-file" and "container-password" should ALWAYS be set (in either command line or config file mode).
-Note: "container-file" and "log-file" options are relative to "server-root". "server-root" default is the current working directory.
+**Note: options "container-file" and "container-password" should ALWAYS be set (in either command line or config file mode).
+Note: "container-file" and "log-file" options are relative to "server-root". "server-root" default is the current working directory.**
 
-## Run Conceal RPC Wallet ==
+## Run the Conceal RPC Wallet
 
 Conceal RPC wallet can be started in both daemon and console modes. 
-
-* '''Daemon mode''' - Conceal RPC Wallet is launched in the background, while you can continue to work with a console window. 
-
-* '''Console mode''' - Conceal RPC Wallet is launched and prints log messages on the screen.
+**Daemon mode** - Conceal RPC Wallet is launched in the background, while you can continue to work with a console window. 
+**Console mode** - Conceal RPC Wallet is launched and prints log messages on the screen.
 
 Conceal RPC wallet starts in console mode by default.
 
-### Start as daemon (UNIX only) ===
+### Start as daemon (UNIX) ===
 
 To start RPC wallet as daemon just set "--daemon" (or short "-d") option.
 
@@ -153,11 +151,11 @@ A note for Windows Users: In case the server root in config file is not specifie
 
 2. Register your Conceal RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
 
- walletd.exe --register-service
+> walletd.exe --register-service
 
-3. After you see message about successful service registration you can run it in your Services panel.
+3. After you see the message about successful service registration you can run it in your Services panel.
 
-## Uninstall service (Windows only) ===
+## Uninstall service (Windows only) 
 
 If you want to delete RPC wallet you have to unregister windows service first (if you have registered it before). Run as an ADMINISTRATOR:
 
