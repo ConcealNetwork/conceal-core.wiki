@@ -39,7 +39,7 @@ The default Conceal daemon RPC port is 16000.
 
 Use the following command to start Conceal RPC Wallet with a remote connection: 
 
-> ./walletd --container-file=**your-container** --container-password=**your-password** --daemon-address=<remote_ip> --daemon-port=16000
+```./walletd --container-file=**your-container** --container-password=**your-password** --daemon-address=<remote_ip> --daemon-port=16000```
 
 Note: Conceal daemon (conceald) should be running and synchronized when starting the RPC wallet in a remote connection mode.
 
@@ -51,21 +51,21 @@ You can also start Conceal RPC Wallet with an in-process node. This allows you t
 
 Use the following command to start the Conceal RPC Wallet with an in-process node:
 
-> ./walletd --container-file=**your-container** --container-password=**your-password** --local
+```./walletd --container-file=**your-container** --container-password=**your-password** --local```
 
 ### Configuration
 
 To configure RPC wallet you can use both command line and config file. Config file allows you to configure your settings only once and use "--config" option further. The command below launches Conceal RPC Wallet with a specific config file:
 
-> ./walletd --config=/myconfig.conf
+```./walletd --config=/myconfig.conf```
 
 To get help on available options run:
 
-> ./walletd -h
+```./walletd -h```
 
 Please note, Conceal RPC Wallet config file may consist only of these options:
 
-bind-address
+```bind-address
 Which address to bind Conceal RPC Wallet to. Default value is 0.0.0.0
 bind-address = 127.0.0.1
 
@@ -102,17 +102,16 @@ Level of logging. Default is 1.
 log-level = 2
 
 local
-Option that allows you to start Conceal RPC Wallet as an in-process node
-local
+An option that allows you to start Conceal RPC Wallet as an in-process node
+local```
 
+#### An example config file:
 
-An example config file:
-
-container-file = your-contain
+```container-file = your-contain
 container-password = your-password
 daemon-port = 16000
 bind-port = 8070
-testnet = no
+testnet = no```
 
 You may specify Conceal config directly through console arguments. Here's the same example as above in console: 
 
