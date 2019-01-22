@@ -1,29 +1,30 @@
-The Conceal RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Conceal payment operations and address management. The Conceal RPC Wallet allows you to accept incoming payments, generate an address for each user via Conceal RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
+The Conceal RPC Wallet is an HTTP server which provides a JSON 2.0 RPC interface for Conceal payment operations and address management. The Conceal RPC Wallet allows you to accept incoming payments, generate an address for each user via Conceal RPC Wallet JSON RPC API etc. 
 
-== Download Conceal RPC Wallet ==
+## Download Conceal RPC Wallet
  
-To start integration process you should first download Conceal RPC Wallet, you can find it here: https://github.com/concealnetwork/conceal-core/releases
+To start the integration process you should first download the lastest Conceal RPC Wallet, you can find it here: https://github.com/concealnetwork/conceal-core/releases
 
 You may also build RPC Wallet from source code: https://github.com/concealnetwork/conceal-core
 
-== Generate a new wallet ==
+## Generate a new wallet container
 
-To start using RPC wallet you must first generate a container. Container file is the only file that stores all data required to run your service. It contains user addresses and private keys required to operate them. Make sure to backup this file regularly.
+To start using the RPC wallet, first generate a wallet container. The container file is the file that stores all data required to run your service. It contains user addresses and private keys required to operate them. Make sure to back up this file regularly.
 
-To generate a new container you should run the following command:
+To generate a new container, run the following command:
 
- $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container
+'''./walletd --container-file=<your-container> --container-password=<your-password> --generate-container'''
 
-where: 
-* '''<mycontainer>''' is the container file name and a path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in new file located in the same folder as RPC Wallet
-* '''<mypass>''' is a secret password for the new wallet file. Whichever you like;
-* '''--generate-container''' option tells RPC wallet to generate container file and exit.
+'''<your-container>''' is the container file name and the path to it (relative or absolute); path is optional in this argument, specifying only a container's name will result in a new file located in the same folder as RPC Wallet
+
+'''<your-password>''' is the secret password for the new wallet file
+
+'''--generate-container''' option tells RPC wallet to generate container file and exit.
 
 Note: if '''<mycontainer>''' exists Conceal RPC Wallet will show you the notification and will ask you to provide a different name.
 
-If the operation was successful you will get a corresponding message with your new Conceal address. At the same time Conceal RPC Wallet will save your container on the local disk (in the same folder where Conceal RPC Wallet is located) and shut down.
+If the operation was successful, you will get a corresponding message with your new Conceal address. At the same time, the Conceal RPC Wallet will save your container on the local disk (in the same folder where Conceal RPC Wallet is located) and shut down.
 
-== Start Conceal RPC Wallet ==
+## Start Conceal RPC Wallet
 
 There are two ways to start Conceal RPC Wallet: 
 
