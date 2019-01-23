@@ -10,4 +10,4 @@ Alternatively, you may also build RPC Wallet from source code: https://github.co
 ### Getting Started
 
 For instructions on getting started with your RPC wallet please follow [this guide](Conceal-RPC-Wallet).
-Please look at our [RPC Wallet API](Conceal-RPC-Wallet) page for a listing of support API calls.
+Visit our [RPC Wallet API](Conceal-RPC-Wallet) page for a listing of support API calls.
