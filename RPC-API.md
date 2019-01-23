@@ -1,17 +1,19 @@
-On this page, you will find a description of every method in the Conceal RPC Wallet API. The Conceal RPC Wallet is an HTTP server which provides a JSON 2.0 RPC interface for Conceal payment operations and address management. 
+On this page you will find description of every method in Karbowanec RPC Wallet API. Conceal RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Conceal payment operations and address management. Each method has its own page that can be found by clicking on this method. 
 
-Make a JSON PRC request to your Conceal RPC Wallet you should use POST request that looks like this: 
+More on how to start and operate Conceal RPC Wallet can be found here: [RPC Wallet]([Conceal)]
+
+To make a JSON PRC request to your Conceal RPC Wallet you should use POST request that looks like this: 
 ```
  http://<service address>:<service port>/json_rpc
 ```
 Where: 
-* &lt;service address&gt; is an IP of Conceal RPC Wallet, if RPC Wallet is located on the local machine it is either 127.0.0.1 or localhost,
-* &lt;service port&gt; is Conceal RPC Wallet port, by default it is bound to 8070 port, but it can be manually bound to any port you want, read more about this 
+* &lt;service address&gt; is an IP of Conceal RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
+* &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
 
 # Reset
 
-'''reset()''' method allows you to re-sync your wallet.
+**reset** method allows you to re-sync your wallet.
 
 
 Input. 
@@ -34,7 +36,7 @@ Input.
 No output in case of success.
 
 
-'''Important:''' If the view_secret_key was not pointed out reset() methods resets the wallet and re-syncs it. If the view_secret_key argument was pointed out reset() method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
+**Important:** If the view_secret_key was not pointed out reset methods resets the wallet and re-syncs it. If the view_secret_key argument was pointed out reset method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
 
 
 Input value example:
@@ -61,7 +63,7 @@ Output value example:
 
 # Get status
 
-'''getStatus()''' method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
+**getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
 
 No input.
@@ -96,7 +98,7 @@ Output:
 | align="center" | 5
 |- 
 | minimalFee
-| Current minimum transaction fee in atomic units.  '''Do not use received value 'as is',''' but to round it up to one of two first digits after leading zeroes or double it to make sure tx will pass in case of minimalFee fluctuations.
+| Current minimum transaction fee in atomic units.  **Do not use received value 'as is',** but to round it up to one of two first digits after leading zeroes or double it to make sure tx will pass in case of minimalFee fluctuations.
 | align="center" | uint64
 | align="center" | 15573245551
 |}
@@ -130,7 +132,7 @@ Output example:
 
 # Save
 
-'''save()''' method allows you to save your wallet by request.
+**save** method allows you to save your wallet by request.
 
 
 No input.
@@ -160,7 +162,7 @@ Output value example:
 
 # Get view key
 
-'''getViewKey()''' method returns your view key.
+**getViewKey** method returns your view key.
 
 
 No input.
@@ -205,7 +207,7 @@ Return value example:
 
 # Get spend keys
 
-'''getSpendKeys()''' method returns your spend keys.
+**getSpendKeys** method returns your spend keys.
 
 
 {| cellspacing="0" cellpadding="5" border="1"
@@ -270,7 +272,7 @@ Return value example:
 
 # Get addresses
 
-'''getAddresses()''' method returns an array of your RPC Wallet's addresses.
+**getAddresses** method returns an array of your RPC Wallet's addresses.
 
 
 No input.
@@ -310,14 +312,14 @@ Output example:
       'addresses':[ 
          'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt',
          'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
-      ]()
+      ]
    }
  }
 ```
 
 # Create address
 
-'''createAddress()''' method creates an additional address in your wallet. 
+**createAddress** method creates an additional address in your wallet. 
 
 
 Input: 
@@ -348,9 +350,9 @@ Input:
 | align="center" |
 |}
 
-'''Note:''' If none of the above mentioned parameters were specified, RPC Wallet creates spend address with generated spend key. 
+**Note:** If none of the above mentioned parameters were specified, RPC Wallet creates spend address with generated spend key. 
 
-'''Note:''' both above mentioned keys in parameters can't be present in a single request
+**Note:** both above mentioned keys in parameters can't be present in a single request
 
 
 Output: 
@@ -391,7 +393,7 @@ Output value example:
 
 # Delete address
 
-'''deleteAddress()''' method deletes a specified address. 
+**deleteAddress** method deletes a specified address. 
 
 
 Input: 
@@ -440,9 +442,9 @@ Output example:
 
 # Get balance
 
-'''getBalance()''' method returns a balance for a specified address.
+**getBalance** method returns a balance for a specified address.
 
-'''Please note:''' If address is not specified, returns a cumulative balance of all RPC Wallet's addresses.
+**Please note:** If address is not specified, returns a cumulative balance of all RPC Wallet's addresses.
 
 
 Input: 
@@ -508,7 +510,7 @@ Output example:
 
 # Get block hashes
 
-'''getBlockHashes()''' method returns an array of block hashes for a specified block range.
+**getBlockHashes** method returns an array of block hashes for a specified block range.
 
 
 Input: 
@@ -579,7 +581,7 @@ Output example:
          '6b1a21634a3d72821c43a244af16098eba7c0a59a2e409efa38bd420702f7594',
          '7bb5ca944c5f916f80d50246f48789cc4605efd166efc2308553fe0d208fbe12',
          '83dfef7c288121d87e60f52c74d3da6b422d4b8581ce732ef8b54273bd6c4f45'
-      ]()
+      ]
    }
  }
 ```
@@ -587,7 +589,7 @@ Output example:
 
 # Get transaction hashes
 
-'''*getTransactionHashes()'''* method returns an array of block and transaction hashes.
+***getTransactionHashes*** method returns an array of block and transaction hashes.
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
 
@@ -608,13 +610,13 @@ Input:
 | align="center" | KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
 |-
 | align="center" | blockHash
-| align="center" | '''Only one of these parameters (blockHash or firstBlockIndex) is allowed.''' 
+| align="center" | **Only one of these parameters (blockHash or firstBlockIndex) is allowed.** 
 | Hash of the starting block
 | align="center" | string
 | align="center" | f8f07ace392474bfbdc0fc30749a45f779a8aea10c489a103270f63ed88178ad
 |-
 | align="center" | firstBlockIndex
-| align="center" | '''Only one of these parameters (blockHash or firstBlockIndex) is allowed.''' 
+| align="center" | **Only one of these parameters (blockHash or firstBlockIndex) is allowed.** 
 | Starting height 
 | align="center" | uint32
 | align="center" | 123123
@@ -632,11 +634,11 @@ Input:
 | align="center" | somePaymentId
 |}
 
-'''*Note:'''* if '''paymentId''' parameter is set, getTransactionHashes() method returns transaction hashes of transactions that contain specified payment_id. (in the set block range)
+***Note:*** if **paymentId** parameter is set, getTransactionHashes method returns transaction hashes of transactions that contain specified payment_id. (in the set block range)
 
-'''Note:''' if '''addresses''' parameter is set, getTransactionHashes() method returns transaction hashes of transactions that contain transfer from at least one of specified addresses.
+**Note:** if **addresses** parameter is set, getTransactionHashes method returns transaction hashes of transactions that contain transfer from at least one of specified addresses.
 
-'''Note:''' if both above mentioned parameters are set, getTransactionHashes() method returns transaction hashes of transactions that contain both specified payment_id and transfer from at least one of specified addresses.
+**Note:** if both above mentioned parameters are set, getTransactionHashes method returns transaction hashes of transactions that contain both specified payment_id and transfer from at least one of specified addresses.
 
 
 Output: 
@@ -664,7 +666,7 @@ Input example:
       'firstBlockIndex':0,
       'addresses':[ 
          'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
-      ]()
+      ]
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -682,7 +684,7 @@ Output example:
             'transactionHashes':[  
                 957dcbf54f327846ea0c7a16b2ae8c24ba3fa8305cc3bbc6424e85e7d358b44b
                 25bb751814dd39bf46c972bd760e7516e34200f5e5dd02fda696671e11201f78
-            ](),
+            ],
             'blockHash':'8a6f1cb7ed7a9db4751d7b283a0482baff20567173dbfae136c9bceb188e51c4'
          }
       ]
@@ -692,7 +694,7 @@ Output example:
 
 # Get transactions
 
-'''getTransactions()''' method returns an array of block and transaction hashes.
+**getTransactions** method returns an array of block and transaction hashes.
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
 
@@ -738,11 +740,11 @@ Input:
 |}
 
 
-'''Note:''' if '''paymentId''' parameter is set, getTransactions() method returns transactions that contain specified payment_id. (in the set block range)
+**Note:** if **paymentId** parameter is set, getTransactions method returns transactions that contain specified payment_id. (in the set block range)
 
-'''Note:''' if '''addresses''' parameter is set, getTransactions() method returns transactions that contain transfer from at least one of specified addresses.
+**Note:** if **addresses** parameter is set, getTransactions method returns transactions that contain transfer from at least one of specified addresses.
 
-'''Note:''' if both above mentioned parameters are set, getTransactions() method returns transactions that contain both specified payment_id and transfer from at least one of specified addresses.
+**Note:** if both above mentioned parameters are set, getTransactions method returns transactions that contain both specified payment_id and transfer from at least one of specified addresses.
 
 
 Output: 
@@ -757,18 +759,18 @@ Output:
 | Array that contains: 
 * block_hash - string - hash of the block which contains a transaction 
 * transactions - array - contains 
-''' transactionHash - string - hash of the transaction
-''' blockIndex - uint32 - number of the block that contains a transaction
-''' timestamp - uint64 - timestamp of the transaction 
-''' isBase - boolean - shows if the transaction is a coinbase transaction or not
-''' unlockTime - uint64 - height of the block when transaction is going to be available for spending 
-''' amount - int64 - amount of the transaction
-''' fee - uint64- transaction fee
-''' extra - string 
-''' paymentId - string - payment_id of the transaction (optional)
-''' transfers - array - contains
-'''* address - string 
-'''* amount - int64
+** transactionHash - string - hash of the transaction
+** blockIndex - uint32 - number of the block that contains a transaction
+** timestamp - uint64 - timestamp of the transaction 
+** isBase - boolean - shows if the transaction is a coinbase transaction or not
+** unlockTime - uint64 - height of the block when transaction is going to be available for spending 
+** amount - int64 - amount of the transaction
+** fee - uint64- transaction fee
+** extra - string 
+** paymentId - string - payment_id of the transaction (optional)
+** transfers - array - contains
+*** address - string 
+*** amount - int64
 | align="center" | array
 | align="center" | See below
 |}
@@ -784,7 +786,7 @@ Input example:
          'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt',
          'KegWNCZv8CQ5YoUZFLAUpxQhHt9FAo5KhXBEaHGTeaDD1t5ZZsKoEMQ8sgUMcyKbwpFJGaaY73Bwf3bUXVLsgAZa7nCv85k',
          'KiQ5AonXm7saDTsNEi9uJsb5HswnafrsVLn2vWT1PGGTi1KFbJypdqs7xWrdU54ieXcdQtiV1bDAcVZjYjwFg41v9v7x869'
-      ](),
+      ],
       paymentId:'somePaymentId'
    },
    'jsonrpc':'2.0',
@@ -817,7 +819,7 @@ Output example:
                         'type':0,
                         'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
                      }
-                  ](),
+                  ],
                   'paymentId':'',
                   'isBase':True
                }
@@ -841,7 +843,7 @@ Output example:
                         'type':0,
                         'address':'KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt'
                      }
-                  ](),
+                  ],
                   'paymentId':'',
                   'isBase':True
                }
@@ -855,7 +857,7 @@ Output example:
 
 # Get unconfirmed transaction hashes
 
-'''getUnconfirmedTransactionHashes()''' method returns information about the current unconfirmed transaction pool or for a specified addresses.
+**getUnconfirmedTransactionHashes** method returns information about the current unconfirmed transaction pool or for a specified addresses.
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
 
@@ -877,7 +879,7 @@ Input:
 |}
 
 
-'''Note:''' if '''addresses''' parameter is set, getUnconfirmedTransactionHashes() method returns transactions that contain transfer from at least one of specified addresses.
+**Note:** if **addresses** parameter is set, getUnconfirmedTransactionHashes method returns transactions that contain transfer from at least one of specified addresses.
 
 
 Output: 
@@ -903,7 +905,7 @@ Input example:
          'KdbDPifEfmQDZAxMxjrkbPPLHtwv1ezGr2GRB3P377ecToxGkrTFTe2EEjAKbhPqA61FPTi14UpkMVMh2pn1et1y8PdDwn4',
          'KfBV6ryfQdrNFhQ3pwnWw21mKomejKpdVj8diVdu5nAdYh7vft5JcMHjMshEcAqAJGaUSmDvTPKTtSWyGxc52R1c4JFVKUP',
          'KdA226MT2R3CtZH6oVHVQJ3J1j6HS7ircHNrJMvSb3tRTqnGEBjqojdUHzPKRigkjecw1iwW15qRp4bWvV2dTuz8QNMdAU8'
-      ]()
+      ]
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -920,7 +922,7 @@ Output example:
          ...,
          ...,
          ...
-      ]()
+      ]
    }
  }
 ```
@@ -928,7 +930,7 @@ Output example:
 
 # Get transaction
 
-'''getTransaction()''' method returns information about a particular transaction. 
+**getTransaction** method returns information about a particular transaction. 
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
 
@@ -970,8 +972,8 @@ Output:
 * extra - string - ?
 * paymentId - string - payment_id of the transaction (optional)
 * transfers - array - contains
-''' address - string 
-''' amount - int64
+** address - string 
+** amount - int64
 | align="center" | array
 | align="center" | See below
 |}
@@ -1019,7 +1021,7 @@ Output example:
                'type':0,
                'address':'KfCPBzzR28edvZqLv6t8XVY98jeK6YEjS3birBPTHjY1hXSFM5k5pjUNSur6UhbP8EaqhZ69PVJF991KqCtYFox7NUSvcjw'
             }
-         ](),
+         ],
          'paymentId':'',
          'isBase':False
       }
@@ -1029,7 +1031,7 @@ Output example:
 
 # Send transaction
 
-'''sendTransaction()''' method allows you to send transaction to one or several addresses. Also, it allows you to use a payment_id for a transaction to a single address. 
+**sendTransaction** method allows you to send transaction to one or several addresses. Also, it allows you to use a payment_id for a transaction to a single address. 
 
 Input:
 
@@ -1092,11 +1094,11 @@ Input:
 | align="center" | KaUMDHkTqSpaDBtK2pZc4MDaveb2DhQfYiUZ2ACy7evsKYYwWefrvhy34RHNChptMPbefT387qpH7MGkWCsdQJAeGpjmhfz
 |}
 
-Note: if container contains only 1 address, '''changeAddress''' field can be left empty and the change is going to be sent to this address
+Note: if container contains only 1 address, **changeAddress** field can be left empty and the change is going to be sent to this address
 
-Note: if '''addresses''' field contains only 1 address, '''changeAddress''' can be left empty and the change is going to be sent to this address
+Note: if **addresses** field contains only 1 address, **changeAddress** can be left empty and the change is going to be sent to this address
 
-Note: in the rest of the cases, '''changeAddress''' field is mandatory and must contain an address. 
+Note: in the rest of the cases, **changeAddress** field is mandatory and must contain an address. 
 
 
 
@@ -1127,7 +1129,7 @@ Input Example:
          'KbzvFzjQeWCZawinhkDZUKF6pjDv1TLU678poSAEFKWRL3kgWk48sxCN8z6tpfkzMZ82AQyfhiU4uZ66mnU942AHKokr6PG',
          'KiHzZqEzezyaZCP5AdZ1v6K1dAi5aBrU3E9czrZbS6whPUVDBLPLdqU4aiLviNUFfXMEh2kQwSEJGBNpegY6To4wQ9aBwDU',
          'KacpStR6z373JoBgBAVoUch9C1Uzbp3p3e95NJkZtcGPe7sJ3AZNzfzL1qzh7zqvekDxvBZepZGqcRsa7MhCmP3NL27GH5V'
-      ](),
+      ],
       'transfers':[ 
          {  
             'amount':123456,
@@ -1141,7 +1143,7 @@ Input Example:
             'amount':345678,
             'address':'KdAzF8benG4aygdY5v5R5j8bLrzN1hSTfb2c8UneNbNW1VB4QnWD7SSPGpne17HGiLhid1VGq73B3Wc6ZWLaq2GZEaw9hrc'
          }
-      ](),
+      ],
       'changeAddress':'KbzvFzjQeWCZawinhkDZUKF6pjDv1TLU678poSAEFKWRL3kgWk48sxCN8z6tpfkzMZ82AQyfhiU4uZ66mnU942AHKokr6PG'
    },
    'jsonrpc':'2.0',
@@ -1164,7 +1166,7 @@ Return value example:
 
 # Get status
 
-'''getStatus()''' method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
+**getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
 
 No input.
@@ -1231,9 +1233,9 @@ Output example:
 
 # Estimate fusion
 
-'''estimateFusion()''' method counts the number of unspent outputs of the specified addresses and returns how many of those outputs can be optimized.
+**estimateFusion** method counts the number of unspent outputs of the specified addresses and returns how many of those outputs can be optimized.
 
-This method is used to understand if a fusion transaction can be created. If '''fusionReadyCount''' returns a value = 0, then a fusion transaction cannot be created.
+This method is used to understand if a fusion transaction can be created. If **fusionReadyCount** returns a value = 0, then a fusion transaction cannot be created.
 
 Input: 
 
@@ -1287,7 +1289,7 @@ Input example:
          'Kis97C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD',
          'KdAzF8benG4aygdY5v5R5j8bLrzN1hSTfb2c8UneNbNW1VB4QnWD7SSPGpne17HGiLhid1VGq73B3Wc6ZWLaq2GZEaw9hrc',
          'KbzvFzjQeWCZawinhkDZUKF6pjDv1TLU678poSAEFKWRL3kgWk48sxCN8z6tpfkzMZ82AQyfhiU4uZ66mnU942AHKokr6PG'
-      ]()
+      ]
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -1309,9 +1311,9 @@ Output example:
 
 # Send fusion transaction
 
-'''sendFusionTransaction()''' method allows you to send a fusion transaction, by taking funds from selected addresses and transferring them to the destination address. 
+**sendFusionTransaction** method allows you to send a fusion transaction, by taking funds from selected addresses and transferring them to the destination address. 
 
-If there aren't any outputs that can be optimized, '''sendFusionTransaction()''' will return an error. You can use '''estimateFusion''' to check the outputs, available for the optimization.
+If there aren't any outputs that can be optimized, **sendFusionTransaction** will return an error. You can use **estimateFusion** to check the outputs, available for the optimization.
 
 Input:
 
@@ -1347,11 +1349,11 @@ Input:
 | align="center" | Kis97C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD
 |}
 
-Note: if container contains only 1 address, '''destinationAddress''' field can be left empty and the funds are going to be sent to this address.
+Note: if container contains only 1 address, **destinationAddress** field can be left empty and the funds are going to be sent to this address.
 
-Note: if '''addresses''' field contains only 1 address, '''destinationAddress''' can be left empty and the funds are going to be sent to this address.
+Note: if **addresses** field contains only 1 address, **destinationAddress** can be left empty and the funds are going to be sent to this address.
 
-Note: in the rest of the cases, '''destinationAddress''' field is mandatory and must contain an address.
+Note: in the rest of the cases, **destinationAddress** field is mandatory and must contain an address.
 
 
 
@@ -1380,7 +1382,7 @@ Input Example:
          'Kis97C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD',
          'KdAzF8benG4aygdY5v5R5j8bLrzN1hSTfb2c8UneNbNW1VB4QnWD7SSPGpne17HGiLhid1VGq73B3Wc6ZWLaq2GZEaw9hrc',
          'KbzvFzjQeWCZawinhkDZUKF6pjDv1TLU678poSAEFKWRL3kgWk48sxCN8z6tpfkzMZ82AQyfhiU4uZ66mnU942AHKokr6PG'
-      ](),
+      ],
       'destinationAddress':'Kak1Nwr16RtJ5M4wLVM7bnAXSMgimsgxiQtoSTXSBUrsQHQ6CbLKeXwimHyn2iqorN2DqL2b4HcaiJLvPmRbUMVXJTLqbjT'
    },
    'jsonrpc':'2.0',
@@ -1402,7 +1404,7 @@ Return value example:
 
 # Validate address
 
-'''validateAddress()''' method allows you to check if provided address is valid.
+**validateAddress** method allows you to check if provided address is valid.
 
 Input: 
 
