@@ -1,6 +1,6 @@
 On this page you will find description of every method in Karbowanec RPC Wallet API. Conceal RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Conceal payment operations and address management. Each method has its own page that can be found by clicking on this method. 
 
-More on how to start and operate Conceal RPC Wallet can be found here: [RPC Wallet]([Conceal)]
+More on how to start and operate Conceal RPC Wallet can be found here:
 
 To make a JSON PRC request to your Conceal RPC Wallet you should use POST request that looks like this: 
 ```
@@ -11,7 +11,7 @@ Where:
 * &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
 
-# Reset
+### Reset
 
 **reset** method allows you to re-sync your wallet.
 
@@ -38,7 +38,7 @@ Output value example:
  }
 ```
 
-# Get status
+### Get status
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
@@ -68,7 +68,7 @@ Output example:
 ```
 
 
-# Save
+### Save
 
 **save** method allows you to save your wallet by request.
 
@@ -98,28 +98,9 @@ Output value example:
  }
 ```
 
-# Get view key
+### Get view key
 
 **getViewKey** method returns your view key.
-
-
-No input.
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| viewSecretKey
-| Private view key
-| string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
-|}
-
 
 Input Example:
 ```
@@ -143,46 +124,9 @@ Return value example:
  }
 ```
 
-# Get spend keys
+### Get spend keys
 
 **getSpendKeys** method returns your spend keys.
-
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| address
-| Yes
-| Valid and existing in this container address
-| string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
-|}
-
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| spendSecretKey
-| Private spend key
-| string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
-|-
-| spendPublicKey
-| Public spend key
-| string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
-|}
-
 
 Input Example:
 ```
@@ -208,28 +152,9 @@ Return value example:
  }
 ```
 
-# Get addresses
+### Get addresses
 
 **getAddresses** method returns an array of your RPC Wallet's addresses.
-
-
-No input.
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| align="center" | addresses
-| Array of strings, where each strings is an address
-| align="center" | array
-| align="center" | See below
-|}
-
 
 Input example:
 ```
@@ -255,58 +180,9 @@ Output example:
  }
 ```
 
-# Create address
+### Create address
 
 **createAddress** method creates an additional address in your wallet. 
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | secretSpendKey
-| align="center" | No
-| Private spend key. If secretSpendKey was specified, RPC Wallet creates spend address
-| align="center" | string
-| align="center" | 
-|-
-| align="center" | publicSpendKey
-| align="center" | No
-| Public spend key. If publicSpendKey was specified, RPC Wallet creates view address
-| align="center" | string
-| align="center" | 
-|-
-| align="center" | reset | 
-| align="center" | No
-| Determines whether reset wallet or not on address creation with spendKey. By default is true - do reset (old behavior)
-| align="center" | boolean
-| align="center" |
-|}
-
-**Note:** If none of the above mentioned parameters were specified, RPC Wallet creates spend address with generated spend key. 
-
-**Note:** both above mentioned keys in parameters can't be present in a single request
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| address
-| Created address
-| string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
-|}
-
 
 Input value example:
 ```
@@ -329,32 +205,9 @@ Output value example:
  }
 ```
 
-# Delete address
+### Delete address
 
 **deleteAddress** method deletes a specified address. 
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | address
-| align="center" | Yes
-| An address to be deleted.
-| align="center" | string
-| KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
-|}
-
-
-Output: 
-
-In case of success returns an empty JSON object.
-
 
 Input example:
 ```
@@ -378,49 +231,11 @@ Output example:
 ```
 
 
-# Get balance
+### Get balance
 
 **getBalance** method returns a balance for a specified address.
 
 **Please note:** If address is not specified, returns a cumulative balance of all RPC Wallet's addresses.
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | address
-| align="center" | No
-| Valid and existing address in this particular wallet
-| align="center" | string
-| align="center" | KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
-|}
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| align="center" | availableBalance
-| Available balance of the specified address
-| align="center" | uint64
-| align="center" | 123123 
-|-
-| align="center" | lockedAmount
-| Locked amount of the specified address
-| align="center" | uint64
-| align="center" | 123123
-|}
-
 
 Input example:
 ```
@@ -446,54 +261,15 @@ Output example:
 ```
 
 
-# Get block hashes
+### Get block hashes
 
 **getBlockHashes** method returns an array of block hashes for a specified block range.
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | firstBlockIndex
-| align="center" | Yes
-| Starting height
-| align="center" | uint32
-| align="center" | 123123
-|-
-| align="center" | blockCount
-| align="center" | Yes
-| Number of blocks to process 
-| align="center" | uint32
-| align="center" | 20
-|}
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| align="center" | blockHashes
-| Array of strings, where each element is a block hash 
-| align="center" | array
-| align="center" | example
-|}
-
 
 Input example:
 ```
  {  
    'params':{  
-      'blockCount':11,
+      'blockCount':5,
       'firstBlockIndex':0
    },
    'jsonrpc':'2.0',
@@ -512,89 +288,23 @@ Output example:
          '657cd1c33df7f4250d581c97db665cb4a1856ebfadd6efabaeab745c2c76b1be',
          '21047174f74576b6722e72646d7bd553e17d7c9f07fef05151bb1f9df7ed9dd8',
          '504b9bfb2cd34531551cb2d68ea3e34e030d991164589ba7ed24e16fed3ea374',
-         'd9d36b5226d11b2cf60e3cf2038b21032c4ac753eabc32fbdd506158f95a69ca',
-         '171be105f8e39729838144c78ced336d0ebc29a4bd2c7a22901c0e8c0eaabb42',
-         '5f7933bd0257649a44e571d59a9f4083297acbdd338c1c0094a7226ade8d0f0f',
-         '967fd52a57e8193f56329bb37abdddce717098429f62c00776342c605a28e19b',
-         '6b1a21634a3d72821c43a244af16098eba7c0a59a2e409efa38bd420702f7594',
-         '7bb5ca944c5f916f80d50246f48789cc4605efd166efc2308553fe0d208fbe12',
-         '83dfef7c288121d87e60f52c74d3da6b422d4b8581ce732ef8b54273bd6c4f45'
+         'd9d36b5226d11b2cf60e3cf2038b21032c4ac753eabc32fbdd506158f95a69ca'
       ]
    }
  }
 ```
 
-
-# Get transaction hashes
+### Get transaction hashes
 
 ***getTransactionHashes*** method returns an array of block and transaction hashes.
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | addresses
-| align="center" | No
-| Array of strings, where each string is an address
-| align="center" | array
-| align="center" | KfXkT5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt
-|-
-| align="center" | blockHash
-| align="center" | **Only one of these parameters (blockHash or firstBlockIndex) is allowed.** 
-| Hash of the starting block
-| align="center" | string
-| align="center" | f8f07ace392474bfbdc0fc30749a45f779a8aea10c489a103270f63ed88178ad
-|-
-| align="center" | firstBlockIndex
-| align="center" | **Only one of these parameters (blockHash or firstBlockIndex) is allowed.** 
-| Starting height 
-| align="center" | uint32
-| align="center" | 123123
-|-
-| align="center" | blockCount
-| align="center" | Yes
-| Number of blocks to return transaction hashes from
-| align="center" | uint32
-| align="center" | 20
-|-
-| align="center" | paymentId
-| align="center" | No
-| Valid payment_id
-| align="center" | string
-| align="center" | somePaymentId
-|}
 
 ***Note:*** if **paymentId** parameter is set, getTransactionHashes method returns transaction hashes of transactions that contain specified payment_id. (in the set block range)
 
 **Note:** if **addresses** parameter is set, getTransactionHashes method returns transaction hashes of transactions that contain transfer from at least one of specified addresses.
 
 **Note:** if both above mentioned parameters are set, getTransactionHashes method returns transaction hashes of transactions that contain both specified payment_id and transfer from at least one of specified addresses.
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| align="center" | items
-| Array that contains: 
-* blockHash - string - hash of the block which contains transaction hashes
-* transactionHashes - array - array of strings, where each string is a transaction hash
-| align="center" | array
-| align="center" | See below
-|}
-
 
 Input example:
 ```
@@ -630,52 +340,11 @@ Output example:
 }
 ```
 
-# Get transactions
+### Get transactions
 
 **getTransactions** method returns an array of block and transaction hashes.
 
 Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
-
-
-Input: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| align="center" | addresses
-| align="center" | No
-| Array of strings, where each string is an address
-| align="center" | array
-| align="center" | See below
-|-
-| align="center" | blockHash
-| align="center" | Only one of these parameters (blockHash or firstBlockIndex) is allowed. 
-| Hash of the starting block
-| align="center" | string
-| align="center" | 8fa07712cbf22c263834c0ac9a3f05058856a1fa7fa3d3eda332f63519b23bd1
-|-
-| align="center" | firstBlockIndex
-| align="center" | Only one of these parameters (blockHash or firstBlockIndex) is allowed. 
-| Starting height 
-| align="center" | uint32
-| align="center" | 123123
-|-
-| align="center" | blockCount
-| align="center" | Yes
-| Number of blocks to return transaction hashes from
-| align="center" | uint32
-| align="center" | 20
-|-
-| align="center" | paymentId
-| align="center" | No
-| Valid payment_id
-| align="center" | string
-| align="center" | somePaymentId
-|}
 
 
 **Note:** if **paymentId** parameter is set, getTransactions method returns transactions that contain specified payment_id. (in the set block range)
@@ -683,35 +352,6 @@ Input:
 **Note:** if **addresses** parameter is set, getTransactions method returns transactions that contain transfer from at least one of specified addresses.
 
 **Note:** if both above mentioned parameters are set, getTransactions method returns transactions that contain both specified payment_id and transfer from at least one of specified addresses.
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| align="center" | items
-| Array that contains: 
-* block_hash - string - hash of the block which contains a transaction 
-* transactions - array - contains 
-** transactionHash - string - hash of the transaction
-** blockIndex - uint32 - number of the block that contains a transaction
-** timestamp - uint64 - timestamp of the transaction 
-** isBase - boolean - shows if the transaction is a coinbase transaction or not
-** unlockTime - uint64 - height of the block when transaction is going to be available for spending 
-** amount - int64 - amount of the transaction
-** fee - uint64- transaction fee
-** extra - string 
-** paymentId - string - payment_id of the transaction (optional)
-** transfers - array - contains
-*** address - string 
-*** amount - int64
-| align="center" | array
-| align="center" | See below
-|}
 
 
 Input example:
@@ -793,7 +433,7 @@ Output example:
 ```
 
 
-# Get unconfirmed transaction hashes
+### Get unconfirmed transaction hashes
 
 **getUnconfirmedTransactionHashes** method returns information about the current unconfirmed transaction pool or for a specified addresses.
 
@@ -866,7 +506,7 @@ Output example:
 ```
 
 
-# Get transaction
+### Get transaction
 
 **getTransaction** method returns information about a particular transaction. 
 
@@ -967,7 +607,7 @@ Output example:
  }
 ```
 
-# Send transaction
+### Send transaction
 
 **sendTransaction** method allows you to send transaction to one or several addresses. Also, it allows you to use a payment_id for a transaction to a single address. 
 
@@ -1102,7 +742,7 @@ Return value example:
 ```
 
 
-# Get status
+### Get status
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
@@ -1169,7 +809,7 @@ Output example:
  }
 ```
 
-# Estimate fusion
+### Estimate fusion
 
 **estimateFusion** method counts the number of unspent outputs of the specified addresses and returns how many of those outputs can be optimized.
 
@@ -1247,7 +887,7 @@ Output example:
  }
 ```
 
-# Send fusion transaction
+### Send fusion transaction
 
 **sendFusionTransaction** method allows you to send a fusion transaction, by taking funds from selected addresses and transferring them to the destination address. 
 
@@ -1340,7 +980,7 @@ Return value example:
  }
 ```
 
-# Validate address
+### Validate address
 
 **validateAddress** method allows you to check if provided address is valid.
 
