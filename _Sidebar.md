@@ -18,3 +18,5 @@
 
 - [RPC Wallet](Conceal-RPC-Wallet)
   - [Download](Conceal-RPC-Wallet#Download)
+  - [Starting the wallet](Conceal-RPC-Wallet#starting-the-rpc-wallet)
+
