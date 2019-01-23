@@ -17,3 +17,4 @@
 - [Security](Security)
 
 - [RPC Wallet](Conceal-RPC-Wallet)
+  - [Download](Conceal-RPC-Wallet#Download)
