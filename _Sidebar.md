@@ -14,9 +14,10 @@
   - [CLI Optimization](Optimize-Wallet-(CLI))
   - [GUI Optimization](Optimize-Wallet-(GUI))
 
+- [Service Integration](Service-Integration)
+  - [RPC Wallet](Conceal-RPC-Wallet)
+  - [RPC Wallet API](RPC-Wallet-API)
+
 - [Security](Security)
 
-- [RPC Wallet](Conceal-RPC-Wallet)
-  - [Download](Conceal-RPC-Wallet#Download)
-  - [Starting the wallet](Conceal-RPC-Wallet#starting-the-rpc-wallet)
 
