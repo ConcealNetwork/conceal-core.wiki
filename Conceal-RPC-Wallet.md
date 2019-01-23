@@ -126,12 +126,14 @@ Note: "container-file" and "log-file" options are relative to "server-root". "se
 ## Run the Conceal RPC Wallet
 
 Conceal RPC wallet can be started in both daemon and console modes. 
+
 **Daemon mode** - Conceal RPC Wallet is launched in the background, while you can continue to work with a console window. 
+
 **Console mode** - Conceal RPC Wallet is launched and prints log messages on the screen.
 
 Conceal RPC wallet starts in console mode by default.
 
-### Start as daemon (UNIX) ===
+### Start as daemon (UNIX)
 
 To start RPC wallet as daemon just set "--daemon" (or short "-d") option.
 
@@ -141,7 +143,7 @@ Note: it's a common practice for daemons to set server root directory.
 
 Server root is the directory where RPC Wallet stores all its files. All relative paths in RPC Wallet configuration are relative to the server root directory.
 
-### Start as service (Windows only) ===
+### Start as service (Windows only)
 
 To run RPC wallet as a service on Windows you have to do the following:
 
