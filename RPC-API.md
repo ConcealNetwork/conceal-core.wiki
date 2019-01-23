@@ -15,29 +15,7 @@ Where:
 
 **reset** method allows you to re-sync your wallet.
 
-
-Input. 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Mandatory
-! Description
-! Format
-! Example
-|-
-| viewSecretKey
-| align="center" | No
-| Private view key
-| string
-| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
-|}
-
-
-No output in case of success.
-
-
 **Important:** If the view_secret_key was not pointed out reset methods resets the wallet and re-syncs it. If the view_secret_key argument was pointed out reset method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
-
 
 Input value example:
 ```
@@ -60,49 +38,9 @@ Output value example:
  }
 ```
 
-
 # Get status
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
-
-
-No input.
-
-
-Output: 
-
-{| cellspacing="0" cellpadding="5" border="1"
-! Argument
-! Description
-! Format
-! Example
-|-
-| blockCount
-| Node's known number of blocks
-| align="center" | uint32
-| align="center" | 123456
-|-
-| knownBlockCount
-| Maximum known number of blocks of all seeds that are connected to the node
-| align="center" | uint32
-| align="center" | 123123
-|-
-| lastBlockHash
-| Hash of the last known block
-| align="center" | string
-| align="center" | 8a6f1cb7ed7a9db4751d7b283a0482baff20567173dbfae136c9bceb188e51c4
-|- 
-| peerCount
-| Connected peers number
-| align="center" | uint32
-| align="center" | 5
-|- 
-| minimalFee
-| Current minimum transaction fee in atomic units.  **Do not use received value 'as is',** but to round it up to one of two first digits after leading zeroes or double it to make sure tx will pass in case of minimalFee fluctuations.
-| align="center" | uint64
-| align="center" | 15573245551
-|}
-
 
 Input example:
 ```
