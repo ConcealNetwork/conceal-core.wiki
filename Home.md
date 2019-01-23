@@ -20,4 +20,5 @@ It is very important that you secure your funds and take every single measure po
 A: Often, this is because of a lot of small incoming transactions. With the command line Concealwallet, you can optimize your wallet to send larger transactions or a single big transaction. See this [guide on wallet optimization](Wallet-Optimization).
 
 **Q: When sending a transaction, the payment ID clears and nothing happens after I hit the send button. What is the issue?**
+
 A: This is commonly caused by trying to send funds before wallet synchronization is complete. Check the bottom left-hand corner of the wallet to ensure that it is synchronized. If you see a message that says 'synchronizing' or 'last block received xxx hours ago', then your wallet is not synchronized with the network.
