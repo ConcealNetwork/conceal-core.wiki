@@ -5,7 +5,7 @@
   - Investments
 
 - [Wallets](Wallets)
-  - Paper Wallet
+  - [Paper Wallet](Wallets#paper-wallet)
   - CLI Wallet
   - GUI Wallet
   - Web Wallet
