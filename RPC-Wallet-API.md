@@ -575,7 +575,7 @@ Input example:
 ```
 {  
    'params':{  
-      'anonymity':6,
+      'anonymity':4,
       'threshold':1000000,
       'addresses':[  
          'ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD',
@@ -587,7 +587,8 @@ Input example:
    'jsonrpc':'2.0',
    'id':'test',
    'method':'sendFusionTransaction'
- }```
+ }
+```
 
 Return value example:
 ```
@@ -595,7 +596,7 @@ Return value example:
    'jsonrpc':'2.0',
    'id':'test',
    'result':{  
-      'transactionHash':'2131231231243rfeff3dsv34746c2163f23a1b6022b32423ec9ae08f'
+      'transactionHash':'arf23rfeee21312er21243rfeff3dsv34746c2163f23a1b6022b32423ec9ae08f'
    }
  }
 ```
