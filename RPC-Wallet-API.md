@@ -575,7 +575,7 @@ Input example:
 ```
 {  
    'params':{  
-      'anonymity':4,
+      'mxiin':4,
       'threshold':1000000,
       'addresses':[  
          'ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD',
