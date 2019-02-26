@@ -562,3 +562,12 @@ Return value example:
    }
  }
 ```
+
+### Send fusion transaction
+
+** sendFusionTransaction** allows you to send a fusion transaction, by taking funds from selected addresses and transferring them to the destination address. If there aren't any outputs that can be optimized, **sendFusionTransaction** will return an error. You can use **estimateFusion** to check the outputs, available for the optimization. 
+
+The **threshold** is the value that determines which outputs will be optimized. Only the outputs, lesser than the threshold value, will be included into a fusion transaction.
+
+The **addresses** field is an array of strings, where each string is an address to take the funds from. If the container or **addresses**  field contains only one address, **destinationAddress** can be left empty and the funds will return to that address.
+
