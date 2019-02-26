@@ -571,3 +571,31 @@ The **threshold** is the value that determines which outputs will be optimized. 
 
 The **addresses** field is an array of strings, where each string is an address to take the funds from. If the container or **addresses**  field contains only one address, **destinationAddress** can be left empty and the funds will return to that address.
 
+Input example:
+```
+{  
+   'params':{  
+      'anonymity':6,
+      'threshold':1000000,
+      'addresses':[  
+         'ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD',
+         'ccx7F8benG4aygdY5v5R5j8bLrzN1hSTfb2c8UneNbNW1VB4QnWD7SSPGpne17HGiLhid1VGq73B3Wc6ZWLaq2GZEaw9hrc',
+         'ccx7FzjQeWCZawinhkDZUKF6pjDv1TLU678poSAEFKWRL3kgWk48sxCN8z6tpfkzMZ82AQyfhiU4uZ66mnU942AHKokr6PG'
+      ],
+      'destinationAddress':'ccx7wr16RtJ5M4wLVM7bnAXSMgimsgxiQtoSTXSBUrsQHQ6CbLKeXwimHyn2iqorN2DqL2b4HcaiJLvPmRbUMVXJTLqbjT'
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'sendFusionTransaction'
+ }```
+
+Return value example:
+```
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'transactionHash':'2131231231243rfeff3dsv34746c2163f23a1b6022b32423ec9ae08f'
+   }
+ }
+```
