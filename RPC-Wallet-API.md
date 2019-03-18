@@ -587,11 +587,12 @@ Input example:
 
 Return value example:
 ```
- {  
-   'jsonrpc':'2.0',
-   'id':'test',
-   'result':{  
-      'transactionHash':'arf23rfeee21312er21243rfeff3dsv34746c2163f23a1b6022b32423ec9ae08f'
+ {
+   "jsonrpc":"2.0",
+   "id":"test",
+   "result":{  
+      "totalOutputCount":1000,
+      "fusionReadyCount":50
    }
  }
 ```
