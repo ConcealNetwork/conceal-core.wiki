@@ -18,6 +18,7 @@
 - [Service Integration](Service-Integration)
   - [RPC Wallet](Conceal-RPC-Wallet)
   - [RPC Wallet API](RPC-Wallet-API)
+  - [Fusion Transactions](Fusion-Transactions)
 
 - [Security](Security)
 
