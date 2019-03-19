@@ -11,16 +11,22 @@ Fusion transaction follows a two-part process:
 ### Step 1 - estimateFusion
 In the examples below, we will look at using estimateFusion to see how many inputs we can fuse for a specific address in the wallet. If the wallet contains only one address, you can omit this parameter.
 
-`{"params": {"address":"ccx7FWKwU67Juvyw5JNmyCEWnEQLCJs196hpHYCbSCWGGykBFZnUnhfLhJUWwU1ixvVTadF5pdGteTMpZyKs5A1D1Lrv8ttyY3","threshold": 10000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}`
+> {"params": {"address":"ccx7FWKwU67Juvyw5JNmyCEWnEQLCJs196hpHYCbSCWGGykBFZnUnhfLhJUWwU1ixvVTadF5pdGteTMpZyKs5A1D1Lrv8ttyY3","threshold": 10000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
 
 The output:
 
-`{"id":"test","jsonrpc":"2.0","result":{"fusionReadyCount":178,"totalOutputCount":402}}`
+> {"id":"test","jsonrpc":"2.0","result":{"fusionReadyCount":178,"totalOutputCount":402}}
 
-Step 2 - sendFusionTransaction
+### Step 2 - sendFusionTransaction
+
 Now that we have determined that we can use fusion transactions to optimize the wallet, we can go ahead and use sendFusionTransaction with the same above threshold. Once again, if the wallet only contains one address, you can omit the use of the address in the parameters.
-{"params": {"threshold":1000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"sendFusionTransaction"}
+
+> {"params": {"threshold":1000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"sendFusionTransaction"}
+
 The output:
-{"id":"test","jsonrpc":"2.0","result":{"transactionHash":"754859bad7144a910fc474ebb565eaca8a7493344c73171b4834fca51a906c12"}}
-What happens we have thousands of outputs?
+
+> {"id":"test","jsonrpc":"2.0","result":{"transactionHash":"754859bad7144a910fc474ebb565eaca8a7493344c73171b4834fca51a906c12"}}
+
+## What happens we have thousands of outputs?
+
 When dealing with a wallet where the number of smaller outputs have built up over time, then you will need to use smaller and smaller values for the threshold. In some cases, use a threshold of 10 or lower to fuse the smallest values. In the rare scenario where there are too many small outputs even at the lowest threshold, you will need to export the keys for that wallet and use the CLI or GUI wallets to run multiple optimization rounds.
