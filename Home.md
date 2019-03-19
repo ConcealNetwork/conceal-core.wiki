@@ -17,7 +17,7 @@ It is very important that you secure your funds and take every single measure po
 
 **Q: I get `Transaction size is too big, please optimize your wallet` or `Transaction is too big` errors, what should I do?**
 
-A: Often, this is because of a lot of small incoming transactions. With the command line Concealwallet, you can optimize your wallet to send larger transactions or a single big transaction. See this [guide on wallet optimization](Wallet-Optimization).
+A: Often, this is because of a lot of small incoming transactions. With the command line Concealwallet, you can optimize your wallet to send larger transactions or a single big transaction. See this [guide on wallet optimization](Wallet-Optimization). Service providers using the RPC Wallet, should look the guide on [Fusion Transactions](Fusion-Transactions).
 
 **Q: When sending a transaction, the payment ID clears and nothing happens after I hit the send button. What is the issue?**
 
