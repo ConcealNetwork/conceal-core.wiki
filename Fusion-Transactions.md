@@ -1,6 +1,6 @@
 A common issue for any service provider is when they get the **“Transaction is too big”** error when trying to execute a transaction. The Cryptonote protocol uses denominations when sending funds and as a result after a lot of incoming transactions, that wallet address can up with hundreds, or even thousands of small outputs.
 
-The solution, for anyone that users **walletd**, is to use fusion transactions to consolidate all the smallest outputs, so that users can send larger amounts. The more outputs you have, the more fusion transactions you will need to do.
+The solution, for anyone that uses our RPC Wallet, **walletd**, is to use fusion transactions to consolidate all the smallest outputs, so that users can send larger amounts. The more outputs you have, the more fusion transactions you will need to do.
 Fusion transactions use a threshold value to determine how many outputs to fuse. Always use atomic units for the threshold value. For example, if you want to fuse all inputs smaller than 1 CCX, then the threshold will need to be 1000000.
 
 Fusion transaction follows a two-part process: 
@@ -30,3 +30,6 @@ The output:
 ## What happens we have thousands of outputs?
 
 When dealing with a wallet where the number of smaller outputs have built up over time, then you will need to use smaller and smaller values for the threshold. In some cases, use a threshold of 10 or lower to fuse the smallest values. In the rare scenario where there are too many small outputs even at the lowest threshold, you will need to export the keys for that wallet and use the CLI or GUI wallets to run multiple optimization rounds.
+
+For instructions on getting started with your RPC wallet please follow [this guide](Conceal-RPC-Wallet).
+Visit our [RPC Wallet API](Conceal-RPC-Wallet) page for a listing of support API calls.
