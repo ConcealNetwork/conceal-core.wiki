@@ -21,6 +21,16 @@ The output:
 
 Now that we have determined that we can use fusion transactions to optimize the wallet, we can go ahead and use sendFusionTransaction with the same above threshold. Once again, if the wallet only contains one address, you can omit the use of the address in the parameters.
 
+**Example 1: with Wallet address:**
+
+> {"params": {"addresses":[     "ccx7HYucKJdgpjJfx9vsPwgL1mcQUxvqkfKhMkKpFcuBewUF54yYLHBJ1o2DaaZDpMPwao332bewKDEZ3PxztQr6AAg6ZeHUTA"],"threshold":1000000000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"sendFusionTransaction"}
+
+The output:
+
+> {"id":"test","jsonrpc":"2.0","result":{"transactionHash":"3810b13dae80dbc289f5e9769b9d4ff1083162a62a4728849a93bd15701da90b"}}
+
+**Example 2: wallet with only one address:**
+
 > {"params": {"threshold":1000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"sendFusionTransaction"}
 
 The output:
