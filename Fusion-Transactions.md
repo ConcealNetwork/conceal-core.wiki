@@ -11,6 +11,8 @@ Fusion transaction follows a two-part process:
 ### Step 1 - estimateFusion
 In the examples below, we will look at using estimateFusion to see how many inputs we can fuse for a specific address in the wallet. If the wallet contains only one address, you can omit this parameter.
 
+**Example 1: with Wallet address:**
+
 > {"params": {"address":"ccx7FWKwU67Juvyw5JNmyCEWnEQLCJs196hpHYCbSCWGGykBFZnUnhfLhJUWwU1ixvVTadF5pdGteTMpZyKs5A1D1Lrv8ttyY3","threshold": 10000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
 
 The output:
