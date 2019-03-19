@@ -11,3 +11,5 @@ Alternatively, you may also build RPC Wallet from source code: https://github.co
 
 For instructions on getting started with your RPC wallet please follow [this guide](Conceal-RPC-Wallet).
 Visit our [RPC Wallet API](Conceal-RPC-Wallet) page for a listing of support API calls.
+
+There is a also guide on optimizing your RPC Wallet with [Fusion Transactions](Fusion-Transactions).
