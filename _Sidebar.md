@@ -13,7 +13,7 @@
 - [Wallet Optimization](Wallet-Optimization) 
   - [CLI Optimization](Optimize-Wallet-(CLI))
   - [GUI Optimization](Optimize-Wallet-(GUI))
-  - [Walletd Fusion Transactions](Fusion-Transactions)
+  - [Fusion Transactions](Fusion-Transactions)
 
 - [Service Integration](Service-Integration)
   - [RPC Wallet](Conceal-RPC-Wallet)
