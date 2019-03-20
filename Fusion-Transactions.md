@@ -13,7 +13,7 @@ In the examples below, we will look at using estimateFusion to see how many inpu
 
 **Example 1: with a single Wallet address:**
 
-> {"params": {"params": {"addresses":["ccx7FWKwU67Juvyw5JNmyCEWnEQLCJs196hpHYCbSCWGGykBFZnUnhfLhJUWwU1ixvVTadF5pdGteTMpZyKs5A1D1Lrv8ttyY3"] ,"threshold": 1000000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
+> {"params": {"addresses":["ccx7FWKwU67Juvyw5JNmyCEWnEQLCJs196hpHYCbSCWGGykBFZnUnhfLhJUWwU1ixvVTadF5pdGteTMpZyKs5A1D1Lrv8ttyY3"] ,"threshold": 1000000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
 
 The output:
 
