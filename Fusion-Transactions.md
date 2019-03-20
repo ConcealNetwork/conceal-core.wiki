@@ -29,7 +29,7 @@ The output:
 
 **Example 3: without specifying the address (this will show the total outputs for all wallets in the container:**
 
-> {"params": {"threshold": 1000000,"mixin":0},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
+> {"params": {"threshold": 1000000},"jsonrpc": "2.0", "id": "test","method":"estimateFusion"}
 
 The output:
 
