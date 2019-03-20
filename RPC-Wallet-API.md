@@ -574,7 +574,7 @@ Input example:
 ```
 {  
    'params':{  
-      'threshold':1000,
+      'threshold':1000000,
       'addresses':[  
          'ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD'
       ]
@@ -610,7 +610,7 @@ Input example:
 ```
 {  
    'params':{  
-      'mixin':0,
+      'anonymity:0,
       'threshold':1000,
       'addresses':[  
          'ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD'
