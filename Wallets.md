@@ -13,7 +13,7 @@ If you only want to receive funds, then all you need is a paper wallet. You will
 
 The command line wallet is a wallet that requires you to enter commands for it to work. The CLI wallet, as the command line wallet is known, is the most stable of all the wallets, and is available for most major platforms. The only limitation is that deposits and investments are only supported on the GUI wallet. [Download the CLI wallet here](https://github.com/ConcealNetwork/conceal-core/releases) .
 
-## Graphical Wallet (GUI)
+## Desktop Wallet
 ![](images/banking-step1.JPG)
 
 Most users prefer to use a wallet with a graphical user interface (GUI). The Conceal Wallet is available on Windows, Ubuntu, and macOS. With the GUI wallet, you can use every feature of the Conceal Cryptocurrency, including [Deposits and Investments](Banking). You can download the GUI wallet [here](https://github.com/ConcealNetwork/conceal-wallet/releases).
