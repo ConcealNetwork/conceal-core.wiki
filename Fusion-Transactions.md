@@ -35,6 +35,8 @@ The output:
 
 > {"id":"test","jsonrpc":"2.0","result":{"fusionReadyCount":343,"totalOutputCount":364}}
 
+**Note:** Please remember that you need to specify the addresses param as an array of strings or you will get the outputs for all the addresses in your container.
+
 ### Step 2 - sendFusionTransaction
 
 Now that we have determined that we can use fusion transactions to optimize the wallet, we can go ahead and use sendFusionTransaction with the same above threshold. Once again, if the wallet only contains one address, you can omit the use of the address in the parameters.
@@ -46,6 +48,8 @@ Now that we have determined that we can use fusion transactions to optimize the 
 The output:
 
 > {"id":"test","jsonrpc":"2.0","result":{"transactionHash":"ea749cd4cf407f5082ec2a20dc71692b470ad2fdf706aaa851ed3926d890c579"}}
+
+**Note:** If you use sendFusionTransaction on an address that does not have sufficient fuseable inputs, you will get an "index out of range" error.
 
 ## What happens we have thousands of outputs?
 
