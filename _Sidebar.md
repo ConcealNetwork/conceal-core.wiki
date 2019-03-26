@@ -12,7 +12,7 @@
 
 - [Wallet Optimization](Wallet-Optimization) 
   - [CLI Optimization](Optimize-Wallet-(CLI))
-  - [Desktop Optimization](Optimize-Wallet-(Desktop))
+  - [Desktop Optimization](Optimize-Wallet-(GUI))
   - [Fusion Transactions](Fusion-Transactions)
 
 - [Service Integration](Service-Integration)
