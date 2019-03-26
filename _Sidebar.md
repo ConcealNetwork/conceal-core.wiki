@@ -7,12 +7,12 @@
 - [Wallets](Wallets)
   - [Paper Wallet](Wallets#paper-wallet)
   - CLI Wallet
-  - [GUI Wallet](Wallets#graphical-wallet-gui)
+  - [Desktop Wallet](Wallets#graphical-wallet-gui)
   - Web Wallet
 
 - [Wallet Optimization](Wallet-Optimization) 
   - [CLI Optimization](Optimize-Wallet-(CLI))
-  - [GUI Optimization](Optimize-Wallet-(GUI))
+  - [Desktop Optimization](Optimize-Wallet-(Desktop))
   - [Fusion Transactions](Fusion-Transactions)
 
 - [Service Integration](Service-Integration)
