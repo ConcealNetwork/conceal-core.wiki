@@ -7,7 +7,7 @@
 - [Wallets](Wallets)
   - [Paper Wallet](Wallets#paper-wallet)
   - CLI Wallet
-  - [Desktop Wallet](Wallets#graphical-wallet-gui)
+  - [Desktop Wallet](Wallets#desktop-wallet)
   - Web Wallet
 
 - [Wallet Optimization](Wallet-Optimization) 
