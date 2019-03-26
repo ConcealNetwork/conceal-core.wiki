@@ -16,7 +16,7 @@ The command line wallet is a wallet that requires you to enter commands for it t
 ## Desktop Wallet
 ![](images/banking-step1.JPG)
 
-Most users prefer to use a wallet with a graphical user interface (GUI). The Conceal Wallet is available on Windows, Ubuntu, and macOS. With the GUI wallet, you can use every feature of the Conceal Cryptocurrency, including [Deposits and Investments](Banking). You can download the GUI wallet [here](https://github.com/ConcealNetwork/conceal-wallet/releases).
+Most users prefer to use a wallet with a graphical user interface (GUI). The Desktop Wallet is available for Windows, Ubuntu, and macOS. With the Desktop wallet, you can use every feature of the Conceal Cryptocurrency, including [Deposits and Investments](Banking). You can download the wallet [here](https://github.com/ConcealNetwork/conceal-wallet/releases).
 
 ## Cloud Wallet 
 
