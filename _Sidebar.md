@@ -1,9 +1,5 @@
 [Home](Home)
 
-- [Banking](Banking)
-  - Deposits
-  - Investments
-
 - [Wallets](Wallets)
   - [Paper Wallet](Wallets#paper-wallet)
   - CLI Wallet
@@ -19,7 +15,5 @@
   - [RPC Wallet](Conceal-RPC-Wallet)
   - [RPC Wallet API](RPC-Wallet-API)
   - [Fusion Transactions](Fusion-Transactions)
-
-- [Security](Security)
 
 
