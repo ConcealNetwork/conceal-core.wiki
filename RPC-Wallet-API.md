@@ -81,15 +81,12 @@ Output example:
 ```
 
 
-### Save
+## save
 
 **save** method allows you to save your wallet by request.
 
-
 No input.
-
-No output in case of success.
-
+No output in the event of success.
 
 Input value example:
 ```
@@ -537,7 +534,7 @@ Output example:
  }
 ```
 
-### Send transaction
+## sendTransaction
 
 **sendTransaction** method allows you to send transaction to one or several addresses. Also, it allows you to use a payment_id for a transaction to a single address. If sending from a single address, then the change address is not required.
 
