@@ -1,4 +1,4 @@
-The Conceal RPC Wallet is an HTTP server which provides a JSON 2.0 RPC interface for integration of payment operations and address management.
+The Conceal RPC Wallet (walletd) is an HTTP server which provides a JSON 2.0 RPC interface for integration of payment operations and address management.
 
 **Download the wallet**
  
