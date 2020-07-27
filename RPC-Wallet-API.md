@@ -11,7 +11,7 @@ Where:
 * &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
 
-## Reset
+## reset
 
 | Argument   | Mandatory | Description                                                                                      | Format |
 | ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
@@ -22,7 +22,7 @@ Where:
 **Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
 
 ```sh
-curl -d '{"jsonrpc":"2.0","id":1,"password":"p@ssw0rd","method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
+curl -d '{"jsonrpc":"2.0","id":1,"method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
 ```
 
 Input value example:
