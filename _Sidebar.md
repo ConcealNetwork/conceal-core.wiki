@@ -3,6 +3,12 @@
 - [Service Integration](Service-Integration)
 - [Getting Started](Getting-Started)
 - [RPC Wallet API](RPC-Wallet-API)
-  -  [Reset](RPC-Wallet-API#reset)
-
-
+    -  [Reset](RPC-Wallet-API#reset)
+    -  [getStatus] (RPC-Wallet-API#get-status)
+    -  [Save] (RPC-Wallet-API#Save)
+    -  [getViewKey](RPC-Wallet-API#get-view-key)
+    -  [getSpendKeys](RPC-Wallet-API#get-spend-keys)
+    -  [getAddresses](https://github.com/ConcealNetwork/conceal-core/wiki/RPC-Wallet-API#get-addresses)
+    -  [createAddress](https://github.com/ConcealNetwork/conceal-core/wiki/RPC-Wallet-API#create-address)
+    -  [deleteAddress](https://github.com/ConcealNetwork/conceal-core/wiki/RPC-Wallet-API#delete-address)
+    -  [getBalance](https://github.com/ConcealNetwork/conceal-core/wiki/RPC-Wallet-API#get-balance)
