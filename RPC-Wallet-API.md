@@ -56,23 +56,27 @@ There are no inputs.
 
 | Argument        | Description                                                                | Format |
 | --------------- | -------------------------------------------------------------------------- | ------ |
+| addressCount    | Number of addresses in the container                                       | int    |
 | blockCount      | Node's known number of blocks                                              | int    |
+| depositCount    | Node's known number of blocks                                              | int    |
 | knownBlockCount | Maximum known number of blocks of all seeds that are connected to the node | int    |
 | lastBlockHash   | Hash of the last known block                                               | string |
 | peerCount       | Connected peers number                                                     | int    |
+| transactionCount| Total number of transactions in the container                              | int    |
 
 Output example:
 ```
 {
-  "id": "test",
-  "jsonrpc": "2.0",
-  "result": {
-    "blockCount": 256739,
-    "knownBlockCount": 256739,
-    "lastBlockHash": "1ae2b3fd7351a84c775e3088869efcc8afe6424cc2bc0ba9bd448c542061099b",
-    "minimalFee": 15645551732,
-    "peerCount": 7
-  }
+    "jsonrpc": "2.0",
+    "result": {
+        "addressCount": 1,
+        "blockCount": 558450,
+        "depositCount": 9,
+        "knownBlockCount": 558450,
+        "lastBlockHash": "c33ea5aa6eac5dd881659b1c9d2b54bceeca8e877c3b0e1159d678b42d3857e7",
+        "peerCount": 8,
+        "transactionCount": 39182
+    }
 }
 ```
 
