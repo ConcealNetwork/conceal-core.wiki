@@ -1,6 +1,6 @@
 [Home](Home)
 
-- [Service Integration](Service-Integration)
+- [Service Wallet](Service-Wallet-(walletd))
 - [Getting Started](Getting-Started)
 - [RPC Wallet API](RPC-Wallet-API)
     -  [Reset](RPC-Wallet-API#reset)
