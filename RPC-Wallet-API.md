@@ -123,24 +123,19 @@ Output value example:
 
 Input Example:
 ```
- {  
-   'params':{  
-   },
-   'jsonrpc':'2.0',
-   'id':'test',
-   'method':'getViewKey'
- }
+{
+  "method": "getViewKey"
+}
 ```
 
 Return value example:
 ```
- {  
-   'jsonrpc':'2.0',
-   'id':'test',
-   'result':{  
-      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
-   }
- }
+{
+    "jsonrpc": "2.0",
+    "result": {
+        "privateViewKey": "4aa1520ef8fa169abb500212d1eda02a72b8b2ff37549c09d67d89d3ca90710e"
+    }
+}
 ```
 
 ## getSpendKeys
