@@ -1,8 +1,8 @@
 [Home](Home)
 
-- [Service Wallet](Service-Wallet-(walletd))
-- [Getting Started](Getting-Started)
-- [RPC Wallet API](RPC-Wallet-API)
+- [Service Wallet (walletd)](Service-Wallet-(walletd))
+  - [Getting Started](Getting-Started)
+  - [RPC Wallet API](RPC-Wallet-API)
     -  [Reset](RPC-Wallet-API#reset)
     -  [getStatus](RPC-Wallet-API#get-status)
     -  [Save](RPC-Wallet-API#Save)
