@@ -17,7 +17,7 @@ Where:
 | ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
 | scanHeight | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
 
-**reset** method allows you to re-sync your wallet.
+**reset** method allows you to re-sync your wallet. Please note that on containers with a lot of wallets and transactions, the process can take longer. Follow the progress of the re-sync using the **getStatus** command.
 
 **Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
 
