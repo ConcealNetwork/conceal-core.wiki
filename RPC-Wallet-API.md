@@ -46,7 +46,7 @@ Output value example:
  }
 ```
 
-### Get status
+## Get status
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
