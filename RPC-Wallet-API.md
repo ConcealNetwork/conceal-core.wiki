@@ -111,9 +111,15 @@ Output value example:
  }
 ```
 
-### Get view key
+## Get view key
 
 **getViewKey** method returns your view key.
+
+**Output**
+
+| Argument      | Description      | Format |
+| ------------- | ---------------- | ------ |
+| viewSecretKey | Private view key | string |
 
 Input Example:
 ```
