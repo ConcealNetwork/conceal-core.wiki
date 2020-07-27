@@ -11,7 +11,11 @@ Where:
 * &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
 
-### Reset
+## Reset
+
+| Argument   | Mandatory | Description                                                                                      | Format |
+| ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
+| scanHeight | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
 
 **reset** method allows you to re-sync your wallet.
 
