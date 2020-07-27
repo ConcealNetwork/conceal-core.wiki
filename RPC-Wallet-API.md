@@ -19,7 +19,11 @@ Where:
 
 **reset** method allows you to re-sync your wallet.
 
-**Important:** If the view_secret_key was not pointed out reset methods resets the wallet and re-syncs it. If the view_secret_key argument was pointed out reset method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
+**Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
+
+```sh
+curl -d '{"jsonrpc":"2.0","id":1,"password":"p@ssw0rd","method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
+```
 
 Input value example:
 ```
@@ -46,16 +50,17 @@ Output value example:
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
 
-Input example:
-```
- {  
-   'params':{  
-   },
-   'jsonrpc':'2.0',
-   'id':'test',
-   'method':'getStatus'
- }
-```
+There are no inputs.
+
+**Output**
+
+| Argument        | Description                                                                | Format |
+| --------------- | -------------------------------------------------------------------------- | ------ |
+| blockCount      | Node's known number of blocks                                              | int    |
+| knownBlockCount | Maximum known number of blocks of all seeds that are connected to the node | int    |
+| lastBlockHash   | Hash of the last known block                                               | string |
+| peerCount       | Connected peers number                                                     | int    |
+
 Output example:
 ```
 {
