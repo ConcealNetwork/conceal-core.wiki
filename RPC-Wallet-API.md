@@ -526,38 +526,35 @@ Output example:
 
 **sendTransaction** method allows you to send transaction to one or several addresses. Also, it allows you to use a payment_id for a transaction to a single address. If sending from a single address, then the change address is not required.
 
-Input Example:
+Example: Multiple transfers in a single transaction
 ```
- {  
-   'params':{  
-      'anonymity':0,
-      'fee':1000000,
-      'unlockTime':0,
-      'paymentId':'somePaymentId',
-      'addresses':[ 
-         'ccx7NoyPjwWSyE2vayDyjSTN6dHeZG24zLXwxVVmQJKHSYaQeSoPnpf26jaTzEEh7BbMj2bSNZq1zEGkH2DYFVMi4ziZRdg67o',
-         'ccx7UB5LixcLaTaXsA58ZC9NzNUBvWzfGG941iP5bx5sVo36SJAr13VTvMrjJp8ETpamwx6Duz1qfjC6cAjX45Mk2FT1TYt4Nr',
-         'ccx7J2ci8AB88UM6q2kgdgget8ZdkC9Mf7XszbGi81hV9ju8ANVqAniYSgUGTqzqJgRcVLYddisreaB3C1R6DfLC9o9C2BuctV'
+{  
+   "params":{  
+      "anonymity":4,
+      "fee":1000,
+      "unlockTime":0,
+      "addresses":[ 
+         "ccx7ZR5167Z9AburnDZ3Wu8712yejVd78TCFZKWn1gTidA1hJfwsVWUYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2ehPA3Sv"
       ],
-      'transfers':[ 
+      "transfers":[ 
          {  
-            'amount':123456,
-            'address':'ccx7VsbGRm5Sc9zhdNn1K2AnhQAge5571ia9MBqhb5NeRkJQiPzKhN62HHjcqQv4UbMzGaJJtDadsfBu53Q3sbHU2uA23YWz9U'
-         },
+            "amount":20000000,
+            "address":"ccx7BtV8DUGNZHxW3k9o2kSzAbwSm33sFMRiR1FRDy2wNuWh5bkFvKeYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2ej6aF7R"
+         },        
          {  
-            'amount':234567,
-            'address':'ccx7NA6ErQzbyEqHXcp6vv32ZRKFGVJx5KTfHHNubjdMJRBv6pdKaY2HReaAErACzt3ZXqFhpzqSSGNYdvtJAws76EagPquaM6'
-         },
+            "amount":20000000,
+            "address":"ccx7V4GWENfe7A38kWpj9EHJ1qHpaztsNNX8x44Kgo6dHKbDwkM6DMnYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2edna4U6"
+         },           
          {  
-            'amount':345678,
-            'address':'ccx7LRr5DmZbKQwcuaz6ZLCyoh2AmkAua5J54s7L68xRfPwkAvBWMaBZs8dL1C9CQuWjqLXh3YbEJfcfC91Tk8Qu81Khvso1ja'
+            "amount":20000000,
+            "address":"ccx7eDWHZTgTZy7gbNL3vPgMiv9CZ1ckaCEQRiBkQmXVGQxAXVXVPunYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2eg6ijCG"
          }
       ],
-      'changeAddress':'ccx7a9wWuM3aCit9beksTrNdmV3j9Hvy6dbhSaY3FLXdbfy6RiVbvZsfukshHtGwxtCJmQp2WcjonSfgQzHU9N6S6mQQh2ucqx'
+      "changeAddress":"ccx7ZR5167Z9AburnDZ3Wu8712yejVd78TCFZKWn1gTidA1hJfwsVWUYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2ehPA3Sv"
    },
-   'jsonrpc':'2.0',
-   'id':'test',
-   'method':'sendTransaction'
+   "jsonrpc":"2.0",
+   "id":"test",
+   "method":"sendTransaction"
  }
 ```
 
