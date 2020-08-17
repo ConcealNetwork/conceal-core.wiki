@@ -12,18 +12,11 @@ JSON-RPC
 }
 ```
 
-### Request Details:
+Request Details:
 
 | Argument | Mandatory | Description                                 | Format |
 | -------- | --------- | ------------------------------------------- | ------ |
 | **address**  | Yes       | Valid address that exists in this container | string |
-
-### Response Details:
-
-| Argument       | Description       | Format |
-| -------------- | ----------------- | ------ |
-| **spendSecretKey** | Private spend key | string |
-| **spendPublicKey** | Public spend key  | string |
 
 ### Response Format:
 
@@ -37,3 +30,9 @@ JSON-RPC
     }
 }
 ```
+Response Details:
+
+| Argument       | Description       | Format |
+| -------------- | ----------------- | ------ |
+| **spendSecretKey** | Private spend key | string |
+| **spendPublicKey** | Public spend key  | string |
