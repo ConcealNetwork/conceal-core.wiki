@@ -1,6 +1,6 @@
 **getStatus** method returns information about the current RPC Wallet state including the number of addresses, transactions, peers, and block information.
 
-### Request Format
+### Request Format:
 
 Command line
 ```sh
@@ -14,7 +14,7 @@ JSON-RPC
 }
 ```
 
-### Response Breakdown:
+### Response Details:
 
 | Argument        | Description                                                                | Format |
 | --------------- | -------------------------------------------------------------------------- | ------ |
