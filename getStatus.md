@@ -30,10 +30,10 @@ Response Details:
 
 | Argument        | Description                                                                | Format |
 | --------------- | -------------------------------------------------------------------------- | ------ |
-| addressCount    | Number of addresses in the container                                       | int    |
-| blockCount      | Node's known number of blocks                                              | int    |
-| depositCount    | Node's known number of blocks                                              | int    |
-| knownBlockCount | Maximum known number of blocks of all seeds that are connected to the node | int    |
-| lastBlockHash   | Hash of the last known block                                               | string |
-| peerCount       | Connected peers number                                                     | int    |
-| transactionCount| Total number of transactions in the container                              | int    |
+| **addressCount **   | Number of addresses in the container                                       | int    |
+| **blockCount**      | Node's known number of blocks                                              | int    |
+| **depositCount**    | Node's known number of blocks                                              | int    |
+| **knownBlockCount** | Maximum known number of blocks of all seeds that are connected to the node | int    |
+| **lastBlockHash**   | Hash of the last known block                                               | string |
+| **peerCount**       | Connected peers number                                                     | int    |
+| **transactionCount**| Total number of transactions in the container                              | int    |
