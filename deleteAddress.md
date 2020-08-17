@@ -6,7 +6,7 @@ JSON-RPC
 ```javascript
 {
    "params": {
-      "address": "ccx7L59nUL2jWiyGwfrjZYc21yVcBmHMEbJnhvqC47QbFXZxtV96WaxYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2efKjZzA"
+      "address": "ccx7L59nUL2jWiyGwf......B6VeGWfV9ZZvkAu8j2efKjZzA"
    },
    "jsonrpc": "2.0",
    "id": "test",
@@ -18,7 +18,7 @@ Request Details:
 
 | Argument       | Mandatory | Description                                                                                                            | Format  | 
 |----------------|-----------|------------------------------------------------------------------------------------------------------------------------|---------|
-| address | No        | Address of a wallet that is a part of this container                                  | string  |
+| address | Yes        | Address of a wallet that is a part of this container                                  | string  |
 
 ### Response Format:
 
