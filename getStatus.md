@@ -2,7 +2,7 @@
 
 ### Request Format:
 
-JSON-RPC
+**JSON-RPC**
 ```javascript
 {  
   "method": "getStatus"
