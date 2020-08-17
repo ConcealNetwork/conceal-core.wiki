@@ -1,9 +1,9 @@
 The **deleteAddress** method deletes a specified address. 
 
-### Request Format
+### Request Format:
 
 JSON-RPC
-``````javascript
+```javascript
 {
    "params": {
       "address": "ccx7L59nUL2jWiyGwfrjZYc21yVcBmHMEbJnhvqC47QbFXZxtV96WaxYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2efKjZzA"
@@ -19,7 +19,6 @@ Request Details:
 | Argument       | Mandatory | Description                                                                                                            | Format  | 
 |----------------|-----------|------------------------------------------------------------------------------------------------------------------------|---------|
 | address | No        | Address of a wallet that is a part of this container                                  | string  |
-
 
 ### Response Format:
 
