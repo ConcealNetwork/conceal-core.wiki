@@ -7,3 +7,4 @@
   -  [getStatus](getStatus)
   -  [getViewKey](getViewKey)
   -  [getSpendKeys](getSpendKeys)
+  -  [getAddresses](getAddresses)
