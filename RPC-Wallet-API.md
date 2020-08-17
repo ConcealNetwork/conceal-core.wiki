@@ -10,42 +10,6 @@ Where:
 * &lt;service address&gt; is an IP of Conceal RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
 * &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
-
-## reset
-
-| Argument   | Mandatory | Description                                                                                      | Format |
-| ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
-| scanHeight | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
-
-**reset** method allows you to re-sync your wallet. Please note that on containers with a lot of wallets and transactions, the process can take longer. Follow the progress of the re-sync using the **getStatus** command.
-
-**Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
-
-```sh
-curl -d '{"jsonrpc":"2.0","id":1,"method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
-```
-
-Input value example:
-```
- {  
-   'params':{  
-      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
-   },
-   'jsonrpc':'2.0',
-   'id':'test',
-   'method':'reset'
- }
-```
-Output value example:
-```
- {  
-   'jsonrpc':'2.0',
-   'id':'test',
-   'result':{  
-   }
- }
-```
-
 ## getStatus
 
 **getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
