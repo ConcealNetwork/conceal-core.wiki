@@ -9,7 +9,7 @@ Command line
 curl -d '{"jsonrpc":"2.0","id":1,"method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
 ```
 
-**JSON-RPC**
+JSON-RPC
 ```
  {  
    'params':{  
@@ -29,7 +29,7 @@ The request can contain the following parameters
 
 ## Response Format:
 
-**JSON-RPC**
+JSON-RPC
 
 ```
  {  
