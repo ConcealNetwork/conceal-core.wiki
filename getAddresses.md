@@ -33,4 +33,4 @@ Response Details:
 
 | Argument       | Description       | Format |
 | -------------- | ----------------- | ------ |
-| **address** | Wallet address | string |
+| **addresses** | Array of wallet addresses | array of strings |
