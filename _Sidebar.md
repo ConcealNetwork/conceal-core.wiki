@@ -8,3 +8,4 @@
   -  [getViewKey](getViewKey)
   -  [getSpendKeys](getSpendKeys)
   -  [getAddresses](getAddresses)
+  -  [createAddress](createAddress)
