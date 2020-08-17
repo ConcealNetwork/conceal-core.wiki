@@ -10,39 +10,7 @@ Where:
 * &lt;service address&gt; is an IP of Conceal RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
 * &lt;service port&gt; is Conceal RPC Wallet port, by default it is binded to 8070 port, but it can be manually binded to any port you want, read more about this 
 
-## getStatus
 
-**getStatus** method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash, peer_count an minimal_fee.
-
-There are no inputs.
-
-**Output**
-
-| Argument        | Description                                                                | Format |
-| --------------- | -------------------------------------------------------------------------- | ------ |
-| addressCount    | Number of addresses in the container                                       | int    |
-| blockCount      | Node's known number of blocks                                              | int    |
-| depositCount    | Node's known number of blocks                                              | int    |
-| knownBlockCount | Maximum known number of blocks of all seeds that are connected to the node | int    |
-| lastBlockHash   | Hash of the last known block                                               | string |
-| peerCount       | Connected peers number                                                     | int    |
-| transactionCount| Total number of transactions in the container                              | int    |
-
-Output example:
-```
-{
-    "jsonrpc": "2.0",
-    "result": {
-        "addressCount": 1,
-        "blockCount": 558450,
-        "depositCount": 9,
-        "knownBlockCount": 558450,
-        "lastBlockHash": "c33ea5aa6eac5dd881659b1c9d2b54bceeca8e877c3b0e1159d678b42d3857e7",
-        "peerCount": 8,
-        "transactionCount": 39182
-    }
-}
-```
 
 
 ## save
