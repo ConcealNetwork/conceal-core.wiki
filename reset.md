@@ -25,7 +25,7 @@ JSON-RPC
 
 | Argument   | Mandatory | Description                                                                                      | Format |
 | ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
-| scanHeight | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
+| **scanHeight** | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
 
 ### Response Format:
 
