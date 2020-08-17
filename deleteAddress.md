@@ -1,4 +1,4 @@
-The **deleteAddress** method deletes a specified address. 
+The **deleteAddress** method deletes a specified wallet address from the container.
 
 ### Request Format:
 
