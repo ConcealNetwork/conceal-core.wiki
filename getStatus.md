@@ -37,3 +37,7 @@ Response Details:
 | **lastBlockHash**   | Hash of the last known block                                               | string |
 | **peerCount**       | Connected peers number                                                     | int    |
 | **transactionCount**| Total number of transactions in the container                              | int    |
+
+
+### Possible Errors:
+- _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
