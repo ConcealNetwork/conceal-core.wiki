@@ -1,4 +1,4 @@
-**getViewKey** method returns your private view key
+The **getViewKey** method returns your private view key.
 
 ### Request Format:
 
