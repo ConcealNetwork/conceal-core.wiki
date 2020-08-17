@@ -5,13 +5,8 @@ The **reset** method allows you to re-sync (rescan) your wallet container includ
 
 ### Request Format:
 
-Command line
-```sh
-curl -d '{"jsonrpc":"2.0","id":1,"method":"reset","params":{"scanHeight":500000}}' http://localhost:8070/json_rpc
-```
-
 JSON-RPC
-```
+```javascript
  {  
    'params':{  
       'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
@@ -34,7 +29,7 @@ Request details:
 
 JSON-RPC
 
-```
+```javascript
  {  
    'jsonrpc':'2.0',
    'id':'test',
