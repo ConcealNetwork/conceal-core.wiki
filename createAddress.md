@@ -34,3 +34,6 @@ Response Details:
 | Argument | Description     | Format |
 |----------|-----------------|--------|
 | address  | Created address | string | 
+
+### Possible Errors:
+- _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
