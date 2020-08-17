@@ -2,7 +2,7 @@ The **reset** method allows you to re-sync (rescan) your wallet container includ
 
 **Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
 
-## Request format
+## Request Format
 
 Command line
 ```sh
@@ -27,7 +27,7 @@ The request can contain the following parameters
 | ---------- | --------- | ------------------------------------------------------------------------------------------------ | ------ |
 | scanHeight | No        | The height to begin scanning for transactions at. This can greatly speed up wallet syncing time. | int    |
 
-Response format:
+## Response Format:
 
 **JSON-RPC**
 
