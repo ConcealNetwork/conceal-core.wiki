@@ -1,5 +1,3 @@
-# reset
-
 The **reset** method allows you to re-sync (rescan) your wallet container including all of the containers addresses. Please note that on containers with a lot of wallets and transactions, the process can some time. The more addresses and transactions, the longer it can take and the more resources intensive it can be. With the **getStatus** command, you can see the current status of the resync.
 
 **Important:** If the view_secret_key is not given, it resets the wallet and re-syncs it. If the view_secret_key argument is given then the  method substitutes the existing wallet with a new one with a specified view_secret_key and creates an address for it. 
