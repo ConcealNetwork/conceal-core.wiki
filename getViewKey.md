@@ -2,23 +2,12 @@
 
 ### Request Format:
 
-Command line
-```sh
-curl -d '{"jsonrpc":"2.0","id":1,"method":"getViewKey","params":{}}' http://localhost:8070/json_rpc
-```
-
 JSON-RPC
 ```javascript
 {
   "method": "getViewKey"
 }
 ```
-
-### Response Details:
-
-| Argument      | Description      | Format |
-| ------------- | ---------------- | ------ |
-| **viewSecretKey** | Private view key | string |
 
 ### Response Format:
 ```javascript
@@ -29,3 +18,9 @@ JSON-RPC
     }
 }
 ```
+
+Response Details:
+
+| Argument      | Description      | Format |
+| ------------- | ---------------- | ------ |
+| **viewSecretKey** | Private view key | string |
