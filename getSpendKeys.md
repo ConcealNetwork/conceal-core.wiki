@@ -1,4 +1,4 @@
-**getSpendKeys** method returns your private and public spend keys.
+The **getSpendKeys** method returns your private and public spend keys.
 
 ### Request Format:
 
