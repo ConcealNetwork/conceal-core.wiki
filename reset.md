@@ -37,3 +37,6 @@ JSON-RPC
    }
  }
 ```
+
+### Possible Errors:
+- _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
