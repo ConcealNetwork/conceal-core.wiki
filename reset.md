@@ -8,12 +8,12 @@ The **reset** method allows you to re-sync (rescan) your wallet container includ
 JSON-RPC
 ```javascript
  {  
-   'params':{  
-      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+   "params":{  
+      "viewSecretKey":"4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907"
    },
-   'jsonrpc':'2.0',
-   'id':'test',
-   'method':'reset'
+   "jsonrpc":"2.0",
+   "id":"test",
+   "method":"reset"
  }
 ```
 
@@ -31,9 +31,9 @@ JSON-RPC
 
 ```javascript
  {  
-   'jsonrpc':'2.0',
-   'id':'test',
-   'result':{  
+   "jsonrpc":"2.0",
+   "id":"test",
+   "result":{  
    }
  }
 ```
