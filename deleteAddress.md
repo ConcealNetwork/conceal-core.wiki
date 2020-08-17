@@ -18,7 +18,7 @@ Request Details:
 
 | Argument       | Mandatory | Description                                                                                                            | Format  | 
 |----------------|-----------|------------------------------------------------------------------------------------------------------------------------|---------|
-| address | Yes        | Address of a wallet that is a part of this container                                  | string  |
+| **address** | Yes        | Address of a wallet that is a part of this container                                  | string  |
 
 ### Response Format:
 
