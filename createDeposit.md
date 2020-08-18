@@ -18,9 +18,9 @@ Request Details:
 
 | Argument       | Mandatory | Description                                                | Format  | 
 |----------------|-----------|------------------------------------------------------------|---------|
-| sourceAddress | Yes        | Wallet address                                  | string  |
-| amount | Yes        | The amount to deposit                                  | int  |
-| term | Yes        | The length of the deposit (Minimum 21,900)               | int  |
+| **sourceAddress** | Yes        | Wallet address                                  | string  |
+| **amount** | Yes        | The amount to deposit                                  | int  |
+| **term** | Yes        | The length of the deposit (Minimum 21,900)               | int  |
 
 
 
@@ -39,9 +39,12 @@ JSON-RPC
 Response Details:
 | Argument       |Description                                                | Format  | 
 |----------------|------------------------------------------------------------|---------|
-| transactionHash | Transaction hash of the creating transaction                                 | string  |
+| **transactionHash** | Transaction hash of the creating transaction                                 | string  |
 
 ### Possible Errors:
 - _Object not found_ - The wallet address does not exist in this container.
 - _Invalid address_ - The source address is not a valid Conceal wallet address.
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
+- _Deposit term is too small_ - The term is less than the minimum 21,900 blocks (one month).
+- _Deposit term is too big_ - The term is larger tan the maximum 262,800 blocks (one year).
+- _Deposit amount is too small_ - The amount is less than the minimum of 1000000 (1 CCX).
