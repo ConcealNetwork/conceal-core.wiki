@@ -41,13 +41,13 @@ JSON-RPC
             "transactionHash": "495f5944490c0ae76eee4c5634a1f9374d7406e728d45fabc4972f997c5e115d",
             "transfers": [
                 {
-                    "address": "ccx7Xh4S7w3RtRbmfv3BaTNMZcbZLu8VShwvmGGBYovyUvhRHiWE4K7K174vDU5hw2eXjGwyiC8JfT3vPaUSmg9g1utGShBrGS",
+                    "address": "ccx7Xh4S7w3RtRbmfv3BaTNMZcbZL......74vDU5hw2eXjGwyiC8JfT3vPaUSmg9g1utGShBrGS",
                     "amount": -7000000,
                     "message": "",
                     "type": 0
                 },
                 {
-                    "address": "ccx7Xh4S7w3RtRbmfv3BaTNMZcbZLu8VShwvmGGBYovyUvhRHiWE4K7K174vDU5hw2eXjGwyiC8JfT3vPaUSmg9g1utGShBrGS",
+                    "address": "ccx7Xh4S7w3RtRbmfv3BaTNMZcbZLu......4vDU5hw2eXjGwyiC8JfT3vPaUSmg9g1utGShBrGS",
                     "amount": 6999000,
                     "message": "",
                     "type": 0
