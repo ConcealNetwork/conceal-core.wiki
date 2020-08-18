@@ -1,4 +1,4 @@
-**Conceal API Reference**
+- **Conceal API Reference**
     - [Service Wallet (walletd)](Service-Wallet-(walletd))
     - [Getting Started](Getting-Started)
     - [RPC Wallet API](RPC-Wallet-API)
