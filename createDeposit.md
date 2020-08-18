@@ -6,8 +6,8 @@ The **createDeposit** method creates a new deposit with a source address and a t
 JSON-RPC
 ```javascript
 {  
-    "params":{  
-        "sourceAddress":"ccx7eDWHZTgTZy7gbNL3vPgMiv9CZ1ckaCEQRiBkQmXVGQxAXVXVPunYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2eg6ijCG",
+   "params":{  
+        "sourceAddress":"ccx7eDWHZTgTZy7gbNL3vP.............zwGakB6VeGWfV9ZZvkAu8j2eg6ijCG",
           "amount": 1000000000,
           "term": 21900
    },
