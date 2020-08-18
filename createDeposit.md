@@ -28,6 +28,12 @@ Request Details:
 
 JSON-RPC
 ```javascript
+{
+    "jsonrpc": "2.0",
+    "result": {
+        "transactionHash": "0a80b8f3362fe6e79fa057e9bb6815f0d994330399ea7e8adf6e08e65be9be85"
+    }
+}
 ```
 
 Response Details:
