@@ -10,5 +10,5 @@
   -  [getAddresses](getAddresses)
   -  [createAddress](createAddress)
   -  [deleteAddress](deleteAddress)
-  **Deposits**
-  -  [createDeposit](createDeposit)
+**Deposit Methods**
+-  [createDeposit](createDeposit)
