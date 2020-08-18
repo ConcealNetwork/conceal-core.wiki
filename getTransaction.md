@@ -67,8 +67,8 @@ Response Details:
 
 | Argument          | Format  | Description                                                                |
 |-------------------|---------|----------------------------------------------------------------------------|
-| `transactionHash`   | string  | hash of the transaction                                                    |
-| `blockIndex`        | uint32  | number of the block that contains a transaction (optional)                 |
+| **transactionHash**   | string  | hash of the transaction                                                    |
+| **blockIndex**       | uint32  | number of the block that contains a transaction (optional)                 |
 | **depositCount**         | uint64  | Number of deposits in the transactions                       |
 | **firstDepositId**        | uint64  | The depositId of the first deposit in the transaction                    |
 | **isBase**            | boolean | shows if the transaction is a coinbase transaction or not                  |
