@@ -16,7 +16,7 @@ Request Details:
 
 | Argument        | Mandatory | Description                       | Format | Example |
 |-----------------|-----------|-----------------------------------|--------|---------|
-| **transactionHash** | Yes       | Hash of the requested transaction | string | example |
+| `**transactionHash**` | Yes       | Hash of the requested transaction | string | example |
 
 
 ### Response Format:
