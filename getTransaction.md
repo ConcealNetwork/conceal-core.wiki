@@ -80,5 +80,5 @@ Response Details:
 | **transfers**         | array   | contains `address` - string; `amount` - int64                              |
 
 ### Possible Errors:
-- _Object not found_ - The wallet address does not exist in this container.
+- _Object not found_ - The transaction does not exist in this container.
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
