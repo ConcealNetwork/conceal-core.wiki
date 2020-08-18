@@ -3,7 +3,7 @@ The **getTransaction** method returns information about a particular transaction
 ### Request Format
 
 JSON-RPC
-``````javascript
+```javascript
 {  
  "params":{  
       "transactionHash":"495f5944490c0ae76eee4c5634a1f9374d7406e728d45fabc4972f997c5e115d"
