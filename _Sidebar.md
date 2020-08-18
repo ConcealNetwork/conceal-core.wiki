@@ -15,3 +15,5 @@
 -  **Deposit Methods**
     -  [createDeposit](createDeposit)
     -  [getDeposit](getDeposit)
+-  **Transaction Methods**
+    -  [getTransaction](getTransaction)
