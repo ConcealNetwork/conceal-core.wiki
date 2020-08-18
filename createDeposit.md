@@ -31,7 +31,9 @@ JSON-RPC
 ```
 
 Response Details:
-
+| Argument       |Description                                                | Format  | 
+|----------------|------------------------------------------------------------|---------|
+| transactionHash | Transaction hash of the creating transaction                                 | string  |
 
 ### Possible Errors:
 - _Object not found_ - The wallet address does not exist in this container.
