@@ -1,5 +1,4 @@
-The **createDeposit** method creates a new deposit with a source address and a term. The output will return the transactionHash of the creating transaction. The deposit will 
- only reflect in the count and deposit index when the tx is confirmed.
+The **createDeposit** method creates a new deposit with a source address and a term. The output will return the transactionHash of the creating transaction. The deposit will only reflect in the count and deposit index when the tx is confirmed. This method is available from version 6.3.0 and newer versions only.
 
 ### Request Format
 
