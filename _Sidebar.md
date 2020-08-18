@@ -1,8 +1,7 @@
-[Home](Home)
-
-- [Service Wallet (walletd)](Service-Wallet-(walletd))
-- [Getting Started](Getting-Started)
-- [RPC Wallet API](RPC-Wallet-API)
+**Conceal API Reference**
+    - [Service Wallet (walletd)](Service-Wallet-(walletd))
+    - [Getting Started](Getting-Started)
+    - [RPC Wallet API](RPC-Wallet-API)
 - **General Methods**
     -  [reset](reset)
     -  [getStatus](getStatus)
