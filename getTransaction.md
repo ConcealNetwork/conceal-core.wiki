@@ -16,7 +16,7 @@ Request Details:
 
 | Argument        | Mandatory | Description                       | Format | Example |
 |-----------------|-----------|-----------------------------------|--------|---------|
-| transactionHash | Yes       | Hash of the requested transaction | string | example |
+| **transactionHash** | Yes       | Hash of the requested transaction | string | example |
 
 
 ### Response Format:
@@ -63,20 +63,23 @@ Response Details:
 
 | Argument    | Description                                                                                          | Format | Example   |
 |-------------|------------------------------------------------------------------------------------------------------|--------|-----------|
-| transaction | Contains (see table below)                                                                           | array  | See below |                                                                                        
+| **transaction** | Contains (see table below)                                                                           | array  | See below |                                                                                        
 
 | Argument          | Format  | Description                                                                |
 |-------------------|---------|----------------------------------------------------------------------------|
-| transactionHash   | string  | hash of the transaction                                                    |
-| blockIndex        | uint32  | number of the block that contains a transaction (optional)                 |
-| depositCount         | uint64  | Number of deposits in the transactions                       |
-| firstDepositId        | uint64  | The depositId of the first deposit in the transaction                    |
-| isBase            | boolean | shows if the transaction is a coinbase transaction or not                  |
-| unlockTime        | uint64  | height of the block when transaction is going to be available for spending |
-| amount            | int64   | amount of the transaction                                                  |
-| fee               | uint64  | transaction fee                                                            |
-| extra             | string  |                                                                            |
-| paymentId         | string  | payment_id of the transaction (optional)                                   |
-| transfers         | array   | contains `address` - string; `amount` - int64                              |
+| **transactionHash**   | string  | hash of the transaction                                                    |
+| **blockIndex**        | uint32  | number of the block that contains a transaction (optional)                 |
+| **depositCount**         | uint64  | Number of deposits in the transactions                       |
+| **firstDepositId**        | uint64  | The depositId of the first deposit in the transaction                    |
+| **isBase**            | boolean | shows if the transaction is a coinbase transaction or not                  |
+| **unlockTime**        | uint64  | height of the block when transaction is going to be available for spending |
+| **amount**            | int64   | amount of the transaction                                                  |
+| **fee**               | uint64  | transaction fee                                                            |
+| **extra**             | string  |                                                                            |
+| **paymentId**         | string  | payment_id of the transaction (optional)                                   |
+| **transfers**         | array   | contains `address` - string; `amount` - int64                              |
 
 ### Possible Errors:
+- _Object not found_ - The wallet address does not exist in this container.
+- _Invalid address_ - The source address is not a valid Conceal wallet address.
+- _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
