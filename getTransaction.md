@@ -81,5 +81,4 @@ Response Details:
 
 ### Possible Errors:
 - _Object not found_ - The wallet address does not exist in this container.
-- _Invalid address_ - The source address is not a valid Conceal wallet address.
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
