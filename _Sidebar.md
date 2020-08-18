@@ -10,8 +10,8 @@
 -  [getViewKey](getViewKey)
 -  [getSpendKeys](getSpendKeys)
 -  **Wallet Address Methods**
-  -  [getAddresses](getAddresses)
-  -  [createAddress](createAddress)
-  -  [deleteAddress](deleteAddress)
+    -  [getAddresses](getAddresses)
+    -  [createAddress](createAddress)
+    -  [deleteAddress](deleteAddress)
 -  **Deposit Methods**
-  -  [createDeposit](createDeposit)
+    -  [createDeposit](createDeposit)
