@@ -9,8 +9,9 @@
 -  [getStatus](getStatus)
 -  [getViewKey](getViewKey)
 -  [getSpendKeys](getSpendKeys)
--  [getAddresses](getAddresses)
--  [createAddress](createAddress)
--  [deleteAddress](deleteAddress)
-**Deposit Methods**
--  [createDeposit](createDeposit)
+-  **Wallet Address Methods**
+  -  [getAddresses](getAddresses)
+  -  [createAddress](createAddress)
+  -  [deleteAddress](deleteAddress)
+-  **Deposit Methods**
+  -  [createDeposit](createDeposit)
