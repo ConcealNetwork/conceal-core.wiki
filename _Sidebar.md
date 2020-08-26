@@ -25,3 +25,4 @@
     -  [sendTransaction](sendTransaction)
     -  [estimateFusion](estimateFusion)
     -  [sendFusionTransaction](sendFusionTransaction)
+    -  [getBlockHashes](getBlockHashes)
