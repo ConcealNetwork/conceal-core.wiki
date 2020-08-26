@@ -7,4 +7,4 @@ You can find it here: https://github.com/concealnetwork/conceal-core/releases. C
 
 ### Getting Started
 
-For instructions on getting started with your RPC wallet please follow [this guide](Getting-Started), and consult the side menu or the bottom of this page for a listing of API calls.
+For instructions on getting started with your RPC wallet please follow [this guide](Getting-Started). It covers [creating a new wallet container](https://github.com/ConcealNetwork/conceal-core/wiki/Getting-Started#generate-a-new-wallet-container).
