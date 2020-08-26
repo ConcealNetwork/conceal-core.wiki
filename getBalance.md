@@ -3,7 +3,7 @@ The **getBalance** method returns a balance for a specified address. If address 
 ### Request Format
 
 JSON-RPC
-``````javascript
+```javascript
 {  
    "params":{  
       "address":"ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt"
