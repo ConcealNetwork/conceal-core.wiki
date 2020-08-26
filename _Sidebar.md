@@ -4,6 +4,7 @@
     - [RPC Wallet API](RPC-Wallet-API)
 - **General Methods**
     -  [reset](reset)
+    -  [save](save)
     -  [getStatus](getStatus)
     -  [getBalance](getBalance)
 - **Private Key Methods**
