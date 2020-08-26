@@ -8,3 +8,28 @@ You can get the latest version on our [releases page](https://github.com/conceal
 ### Getting Started
 
 For instructions on getting started with your RPC wallet please follow [this guide](Getting-Started). It covers [creating a new wallet container](https://github.com/ConcealNetwork/conceal-core/wiki/Getting-Started#generate-a-new-wallet-container).
+
+- **General Methods**
+    -  [reset](reset)
+    -  [save](save)
+    -  [getStatus](getStatus)
+    -  [getBalance](getBalance)
+- **Private Key Methods**
+    -  [getViewKey](getViewKey)
+    -  [getSpendKeys](getSpendKeys)
+-  **Wallet Address Methods**
+    -  [getAddresses](getAddresses)
+    -  [createAddress](createAddress)
+    -  [deleteAddress](deleteAddress)
+-  **Deposit Methods**
+    -  [createDeposit](createDeposit)
+    -  [getDeposit](getDeposit)
+-  **Transaction Methods**
+    -  [getTransaction](getTransaction)
+    -  [getTransactions](getTransactions)
+    -  [getTransactionHashes](getTransactionHashes)
+    -  [getUnconfirmedTransactionHashes](getUnconfirmedTransactionHashes)
+    -  [sendTransaction](sendTransaction)
+    -  [estimateFusion](estimateFusion)
+    -  [sendFusionTransaction](sendFusionTransaction)
+
