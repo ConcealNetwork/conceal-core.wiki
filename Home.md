@@ -3,7 +3,7 @@ The Conceal RPC Wallet (walletd) is an HTTP server which provides a JSON 2.0 RPC
 ### **Download**
  
 To start the integration process you should first download the latest Conceal RPC Wallet for your operating system. 
-You can find it here: https://github.com/concealnetwork/conceal-core/releases. Current operating support is limited to Windows x64, Ubuntu 16.04, Ubuntu 18.04 LTS, Ubuntu 20.04, ARM, ARM64, and macOS. Alternatively, you may also build RPC Wallet from source code: https://github.com/concealnetwork/conceal-core
+You can get the latest version on our [releases page](https://github.com/concealnetwork/conceal-core/releases). Current operating support is limited to Windows x64, Ubuntu 16.04, Ubuntu 18.04 LTS, Ubuntu 20.04, ARM, ARM64, and macOS. Alternatively, you may also build RPC Wallet from the [source code](https://github.com/concealnetwork/conceal-core).
 
 ### Getting Started
 
