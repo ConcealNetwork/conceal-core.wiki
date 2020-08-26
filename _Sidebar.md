@@ -5,6 +5,7 @@
 - **General Methods**
     -  [reset](reset)
     -  [getStatus](getStatus)
+    -  [getBalance](getBalance)
 - **Private Key Methods**
     -  [getViewKey](getViewKey)
     -  [getSpendKeys](getSpendKeys)
