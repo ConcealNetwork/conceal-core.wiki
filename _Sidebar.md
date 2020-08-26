@@ -19,4 +19,5 @@
     -  [getDeposit](getDeposit)
 -  **Transaction Methods**
     -  [getTransaction](getTransaction)
+    -  [estimateFusion](estimateFusion)
     -  [sendFusionTransaction](sendFusionTransaction)
