@@ -19,6 +19,7 @@
     -  [getDeposit](getDeposit)
 -  **Transaction Methods**
     -  [getTransaction](getTransaction)
+    -  [getUnconfirmedTransactionHashes](getUnconfirmedTransactionHashes)
     -  [sendTransaction](sendTransaction)
     -  [estimateFusion](estimateFusion)
     -  [sendFusionTransaction](sendFusionTransaction)
