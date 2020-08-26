@@ -1,0 +1,82 @@
+**getTransactions** method returns an array of block and transaction hashes.
+Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
+
+**Note:** if **paymentId** parameter is set, getTransactions method returns transactions that contain specified payment_id. (in the set block range). Also, if **addresses** parameter is set, getTransactions method returns transactions that contain transfer from at least one of specified addresses. When both above mentioned parameters are set, getTransactions method returns transactions that contain both specified payment_id and transfer from at least one of specified addresses.
+
+Input example:
+```
+ {  
+   "params":{  
+      "blockCount":1000,
+      "firstBlockIndex":1,
+      "addresses":[ 
+         "ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt",
+         "ccx7NCZv8CQ5YoUZFLAUpxQhHt9FAo5KhXBEaHGTeaDD1t5ZZsKoEMQ8sgUMcyKbwpFJGaaY73Bwf3bUXVLsgAZa7nCv85k",
+         "ccx7AonXm7saDTsNEi9uJsb5HswnafrsVLn2vWT1PGGTi1KFbJypdqs7xWrdU54ieXcdQtiV1bDAcVZjYjwFg41v9v7x869"
+      ],
+      paymentId:"somePaymentId"
+   },
+   "jsonrpc":"2.0",
+   "id":"test",
+   "method":"getTransactions"
+ }
+```
+Output example:
+```
+ {  
+   "jsonrpc":"2.0",
+   "id":"test",
+   "result":{  
+      "items":[ 
+         {  
+            "blockHash":"01bd06ca731914f27e143bbb902ce0bc05bff13d76faa027ea817e68f217488c",
+            "transactions":[  
+               {  
+                  "fee":-70368475742208,
+                  "extra":"0127cea59bfadc49aa02ed4a225936671e55607b5241621abca2a5e14405906dbb",
+                  "timestamp":1446029698,
+                  "blockIndex":1,
+                  "state":0,
+                  "transactionHash":"06ec210a8359f253f8b2160a0d6040cf89f2a05a553aaa577b7f508ee5d831f9",
+                  "amount":70368475742208,
+                  "unlockTime":11,
+                  "transfers":[  
+                     {  
+                        "amount":70368475742208,
+                        "type":0,
+                        "address":"ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt"
+                     }
+                  ],
+                  "paymentId":"",
+                  "isBase":True
+               }
+            ]
+         },
+         {  
+            "blockHash":"28aa7d32f4274f6387969d7671bd4db98fd871bf0dd510a1df5e2ef4b1d41a35",
+            "transactions":[ 
+               {  
+                  "fee":-70368207307776,
+                  "extra":"01a8e6e408282b2ddf343e20d5e9aab283723ba10ab7ab7b3131f6981b02a84431",
+                  "timestamp":1446029698,
+                  "blockIndex":2,
+                  "state":0,
+                  "transactionHash":"922d00d2e6eaed63f62d8e3b968cb08b6ea5c555fe0e6af948ab06efe6eb213a",
+                  "amount":70368207307776,
+                  "unlockTime":12,
+                  "transfers":[  
+                     {  
+                        "amount":70368207307776,
+                        "type":0,
+                        "address":"ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt"
+                     }
+                  ],
+                  "paymentId":"",
+                  "isBase":True
+               }
+            ]
+         }
+      ]
+   }
+ }
+```
