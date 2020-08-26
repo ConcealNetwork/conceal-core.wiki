@@ -20,6 +20,7 @@
 -  **Transaction Methods**
     -  [getTransaction](getTransaction)
     -  [getTransactions](getTransactions)
+    -  [getTransactionHashes](getTransactionHashes)
     -  [getUnconfirmedTransactionHashes](getUnconfirmedTransactionHashes)
     -  [sendTransaction](sendTransaction)
     -  [estimateFusion](estimateFusion)
