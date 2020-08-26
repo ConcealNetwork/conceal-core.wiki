@@ -11,13 +11,13 @@ For instructions on getting started with your RPC wallet please follow [this gui
 
 
 | **General Methods** 
-    -  [reset](reset)
-    -  [save](save)
-    -  [getStatus](getStatus)
-    -  [getBalance](getBalance) |
+  -  [reset](reset)
+  -  [save](save)
+  -  [getStatus](getStatus)
+  -  [getBalance](getBalance) |
 | **Private Key Methods**
-    -  [getViewKey](getViewKey)
-    -  [getSpendKeys](getSpendKeys) |
+  -  [getViewKey](getViewKey)
+  -  [getSpendKeys](getSpendKeys) |
 -  **Wallet Address Methods**
     -  [getAddresses](getAddresses)
     -  [createAddress](createAddress)
