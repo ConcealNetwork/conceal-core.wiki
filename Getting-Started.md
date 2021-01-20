@@ -1,6 +1,6 @@
 ## Generate a new wallet container
 
-To start using the RPC wallet ('walletd'/service wallet), first generate a wallet container. The container file is the file that stores all data required to run your service. It contains user addresses and private keys required to operate them. Make sure to back up this file regularly.
+To start using the RPC wallet ('walletd'), first generate a wallet container. The container file is the file that stores all data required to run your service. It contains user addresses and private keys required to operate them. Make sure to back up this file regularly.
 
 To generate a new container, run the following command:
 
