@@ -1,6 +1,6 @@
 - **Conceal API Reference**
-    - [Home](Conceal-RPC-Wallet-(walletd))
-    - [Getting Started](Conceal-RPC-Wallet-(walletd):-Getting-Started)
+    - [Home](Conceal-RPC-Wallet)
+    - [Getting Started](Getting-Started)
     - [RPC Wallet API](RPC-Wallet-API)
 - **General Methods**
     -  [reset](reset)
