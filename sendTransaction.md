@@ -1,6 +1,3 @@
-Send transaction
-----------------
-
 **sendTransaction** method allows you to send transaction to one or several addresses. Also, it allows you to use a payment\_id for a transaction to a single address.
 
 Input:
