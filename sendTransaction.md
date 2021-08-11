@@ -8,7 +8,7 @@ Input:
 | transfers     | Yes       | Array that contains: `address` - string; `amount` - int64                                                                                                                                                  | array  | "amount": 10000000000, "address": "ccx7BtV8DUGNZHxW3k9o2kSzAbwSm33sFMRiR1FRDy2wNuWh5bkFvKeYLaAhRjv4qwMBzwGakB6VeGWfV9ZZvkAu8j2ej6aF7R" |
 | fee           | Yes       | Transaction fee. Minimal fee in Karbowanec network is .0001 KRB. This parameter should be specified in minimal available KRB units. For example, if your fee is .01 KRB, you should pass it as 10000000000 | uint64 | 1000000                                                                                                                             |
 | unlockTime    | No        | Height of the block until which transaction is going to be locked for spending.                                                                                                                            | uint64 | 0                                                                                                                                   |
-| anonymity     | Yes       | Privacy level (a discrete number from 1 to infinity). Level 6 and higher is recommended.                                                                                                                   | uint64 | 6                                                                                                                                   |
+| anonymity     | Yes       | Privacy level (a discrete number from 1 to infinity). Level 6 and higher is recommended.                                                                                                                   | uint64 | 4                                                                                                                                   |
 | extra         | No        | String of variable length. Can contain A-Z, 0-9 characters.                                                                                                                                                | string |                                                                                                                                     |
 | paymentId     | No        | payment_id                                                                                                                                                                                                | string | somePaymentId                                                                                                                       |
 | changeAddress | No        | Valid and existing in this container address.                                                                                                                                                              | string | KaUMDHkTqSpaDBtK2pZc4MDaveb2DhQfYiUZ2ACy7evsKYYwWefrvhy34RHNChptMPbefT387qpH7MGkWCsdQJAeGpjmhfz                                     |
@@ -29,7 +29,7 @@ Input Example:
 ```
 {  
   "params":{  
-     "anonymity":0,
+     "anonymity":4,
      "fee":1000000,
      "unlockTime":0,
      "paymentId":"somePaymentId",
