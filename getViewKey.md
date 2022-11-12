@@ -1,26 +1,31 @@
 The **getViewKey** method returns your private view key.
 
-### Request Format:
+### Request Format
 
 JSON-RPC
-```javascript
+
+```json
 {
+  "jsonrpc": "2.0",
+  "id": 15,
   "method": "getViewKey"
 }
 ```
 
-### Response Format:
-```javascript
+### Response Format
+
+```json
 {
-    "jsonrpc": "2.0",
-    "result": {
-        "privateViewKey": "4aa1520ef8fa169abb500212d1eda02a72b8b2ff37549c09d67d89d3ca90710e"
-    }
+  "jsonrpc": "2.0",
+  "id": 15,
+  "result": {
+    "privateViewKey": "4aa1520ef8fa169abb500212d1eda02a72b8b2ff37549c09d67d89d3ca90710e"
+  }
 }
 ```
 
 Response Details:
 
-| Argument      | Description      | Format |
-| ------------- | ---------------- | ------ |
-| **viewSecretKey** | Private view key | string |
+| Argument           | Description      | Format |
+|--------------------|------------------|--------|
+| **privateViewKey** | Private view key | string |

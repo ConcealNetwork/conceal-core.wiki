@@ -1,29 +1,30 @@
-The **save()** method allows you to save your wallet.
+The **save** method allows you to save your wallet.
 
 ### Request Format
 
 JSON-RPC
-```javascript
- {  
-   "params":{  
-   },
-   "jsonrpc":"2.0",
-   "id":"test",
-   "method":"save"
- }
+
+```json
+ {
+  "jsonrpc": "2.0",
+  "id": 17,
+  "method": "save"
+}
 ```
- 
-### Response Format:
+
+### Response Format
 
 JSON-RPC
-```javascript
- {  
-   "jsonrpc":"2.0",
-   "id":"test",
-   "result":{  
-   }
- }
+
+```json
+ {
+  "jsonrpc": "2.0",
+  "id": 17,
+  "result": {
+  }
+}
 ```
 
-### Possible Errors:
+### Possible Errors
+
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.

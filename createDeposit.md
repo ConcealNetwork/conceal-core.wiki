@@ -1,45 +1,54 @@
-The **createDeposit** method creates a new deposit with a source address and a term. The output will return the transactionHash of the creating transaction. The deposit will only reflect in the count and deposit index when the tx is confirmed. This method is available from version 6.3.0 and newer versions only.
+The **createDeposit** method creates a new deposit with a source address and a term. The output will return the
+transactionHash of the creating transaction. The deposit will only reflect in the count and deposit index when the tx is
+confirmed. This method is available from version 6.3.0 and newer versions only.
 
-### Request Format:
+### Request Format
 
 JSON-RPC
-```javascript
-{  
-   "params":{  
-        "sourceAddress":"ccx7eDWHZTgTZy7gbNL3vP.............zwGakB6VeGWfV9ZZvkAu8j2eg6ijCG",
-          "amount": 1000000000,
-          "term": 21900
-   },
-   "method":"createDeposit"
- }
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "createDeposit",
+  "params": {
+    "sourceAddress": "ccx7dehAGh837bfSfo18wJ1WzeCUWnzv3D23hvR8npyhHxoa6E3WXqNgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHHofFDJ",
+    "amount": 1000000000,
+    "term": 21900
+  }
+}
 ```
- 
+
 Request Details:
 
-| Argument       | Mandatory | Description                                                | Format  | 
-|----------------|-----------|------------------------------------------------------------|---------|
-| **sourceAddress** | Yes        | Wallet address                                  | string  |
-| **amount** | Yes        | The amount to deposit                                  | int  |
-| **term** | Yes        | The length of the deposit (Minimum 21,900)               | int  |
+| Argument          | Mandatory | Description                                | Format |
+|-------------------|-----------|--------------------------------------------|--------|
+| **sourceAddress** | Yes       | Wallet address                             | string |
+| **amount**        | Yes       | The amount to deposit                      | int    |
+| **term**          | Yes       | The length of the deposit (Minimum 21,900) | int    |
 
-### Response Format:
+### Response Format
 
 JSON-RPC
-```javascript
+
+```json
 {
-    "jsonrpc": "2.0",
-    "result": {
-        "transactionHash": "0a80b8f3362fe6e79fa057e9bb6815f0d994330399ea7e8adf6e08e65be9be85"
-    }
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "transactionHash": "0a80b8f3362fe6e79fa057e9bb6815f0d994330399ea7e8adf6e08e65be9be85"
+  }
 }
 ```
 
 Response Details:
-| Argument       |Description                                                | Format  | 
-|----------------|------------------------------------------------------------|---------|
-| **transactionHash** | Transaction hash of the creating transaction                                 | string  |
 
-### Possible Errors:
+| Argument            | Description                                  | Format |
+|---------------------|----------------------------------------------|--------|
+| **transactionHash** | Transaction hash of the creating transaction | string |
+
+### Possible Errors
+
 - _Object not found_ - The wallet address does not exist in this container.
 - _Invalid address_ - The source address is not a valid Conceal wallet address.
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.

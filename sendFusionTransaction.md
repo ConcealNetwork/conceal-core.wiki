@@ -1,33 +1,60 @@
-The **sendFusionTransaction** allows you to send a fusion transaction, by taking funds from selected addresses and transferring them to the destination address. If there aren"t any outputs that can be optimized, **sendFusionTransaction** will return an error. You can use **estimateFusion** to check the outputs, available for the optimization. 
+The **sendFusionTransaction** method allows you to send a fusion transaction, by taking funds from selected addresses
+and transferring them to the destination address. If there aren't any outputs that can be optimized, **
+sendFusionTransaction** will return an error. You can use **estimateFusion** to check the outputs, available for the
+optimization.
 
-The **threshold** is the value that determines which outputs will be optimized. Only the outputs, lesser than the threshold value, will be included into a fusion transaction. This value is in atomic units, so 1000 is 0.001000 CCX.
+The **threshold** is the value that determines which outputs will be optimized. Only the outputs, lesser than the
+threshold value, will be included into a fusion transaction. This value is in atomic units, so 1000 is 0.001000 CCX.
 
-The **addresses** field is an array of strings, where each string is an address to take the funds from. If the container or **addresses**  field contains only one address, **destinationAddress** can be left empty and the funds will return to that address.
+The **addresses** field is an array of strings, where each string is an address to take the funds from. If the container
+or **addresses**  field contains only one address, **destinationAddress** can be left empty and the funds will return to
+that address.
 
-Input example:
-```
-{  
-   "params":{  
-      "anonymity:0,
-      "threshold":1000,
-      "addresses":[  
-         "ccx77C9AM1PQataUmbpjmXbZz2KSynxgURYb8moceDPXVWBwt4pjGtvAmfY3qmhcrBZgyKfLGnhGCW8LxBHGiDrrC5GLjhD"
-      ],
-      "destinationAddress":"ccx7wr16RtJ5M4wLVM7bnAXSMgimsgxiQtoSTXSBUrsQHQ6CbLKeXwimHyn2iqorN2DqL2b4HcaiJLvPmRbUMVXJTLqbjT"
-   },
-   "jsonrpc":"2.0",
-   "id":"test",
-   "method":"sendFusionTransaction"
- }
+### Request Format
+
+JSON-RPC
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 18,
+  "method": "sendFusionTransaction",
+  "params": {
+    "anonymity": 0,
+    "threshold": 1000,
+    "addresses": [
+      "ccx7Sh1w3q9jmrzw3XkKPRBa4ZB8mxp5rH4Rm4cWJgDYNNahMKoEuYxgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHF7W6gc"
+    ],
+    "destinationAddress": "ccx7dehAGh837bfSfo18wJ1WzeCUWnzv3D23hvR8npyhHxoa6E3WXqNgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHHofFDJ"
+  }
+}
 ```
 
-Return value example:
+Request Details:
+
+| Argument               | Mandatory | Description                                                                                                                                         | Format           |
+|------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| **threshold**          | Yes       | value that determines which outputs will be optimized. Only the outputs lesser than the threshold value will be included into a fusion transaction. | int              |
+| **anonymity**          | Yes       | Privacy level (a discrete number from 1 to infinity). Level 5 is recommended, a lower value will be needed for very small inputs amount             | int              |
+| **addresses**          | No        | addresses to take the funds from                                                                                                                    | array of strings |
+| **destinationAddress** | No        | address where all the funds will be returned                                                                                                        | array of strings |
+
+### Response Format
+
+JSON-RPC
+
+```json
+ {
+  "jsonrpc": "2.0",
+  "id": 18,
+  "result": {
+    "transactionHash": "9b1859d9b3bf42d299f0898bb454539ca445a5c47f3ffa28853bad1151547d1c"
+  }
+}
 ```
- {  
-   "jsonrpc":"2.0",
-   "id":"test",
-   "result":{  
-      "transactionHash":"arf23rfeee21312er21243rfeff3dsv34746c2163f23a1b6022b32423ec9ae08f"
-   }
- }
-```
+
+Response Details:
+
+| Argument            | Description                    | Format |
+|---------------------|--------------------------------|--------|
+| **transactionHash** | hash of the fusion transaction | string |

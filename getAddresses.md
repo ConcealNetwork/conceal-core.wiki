@@ -1,36 +1,36 @@
-The **getAddresses** method returns an array of address from the current container.
+The **getAddresses** method returns the array of addresses from the current container.
 
-### Request Format:
+### Request Format
 
 JSON-RPC
-```javascript
- {  
-   "params":{  
-   },
-   "jsonrpc":"2.0",
-   "id":"test",
-   "method":"getAddresses"
- }
+
+```json
+ {
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "getAddresses"
+}
 ```
 
-### Response Format:
+### Response Format
 
 JSON-RPC
-```javascript
- {  
-   "jsonrpc":"2.0",
-   "id":"test",
-   "result":{  
-      "addresses":[ 
-         "ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt",
-         "ccx7T5VmdqmA7bWqSH37p87hSXBdTpTogN4mGHPARUSJaLse6jbXaVbVkLs3DwcmuD88xfu835Zvh6qBPCUXw6CHK8koDCt"
-      ]
-   }
- }
+
+```json
+ {
+  "jsonrpc": "2.0",
+  "id": 5,
+  "result": {
+    "addresses": [
+      "ccx7dehAGh837bfSfo18wJ1WzeCUWnzv3D23hvR8npyhHxoa6E3WXqNgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHHofFDJ",
+      "ccx7Sh1w3q9jmrzw3XkKPRBa4ZB8mxp5rH4Rm4cWJgDYNNahMKoEuYxgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHF7W6gc"
+    ]
+  }
+}
 ```
 
 Response Details:
 
-| Argument       | Description       | Format |
-| -------------- | ----------------- | ------ |
+| Argument      | Description               | Format           |
+|---------------|---------------------------|------------------|
 | **addresses** | Array of wallet addresses | array of strings |

@@ -1,39 +1,44 @@
-The **createAddress** method creates an additional address in your wallet. 
+The **createAddress** method creates an additional address in your wallet.
 
 ### Request Format
 
 JSON-RPC
-```javascript
-{  
-   "method":"createAddress"
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "createAddress"
 }
 ```
- 
+
 Request Details:
 
-| Argument       | Mandatory | Description                                                                                                            | Format  | 
-|----------------|-----------|------------------------------------------------------------------------------------------------------------------------|---------|
-| **spendSecretKey** | No        | Private spend key. If spendSecretKey a wallet address is created with that key, effectively importing a wallet.                                   | string  |
-| **spendPublicKey** | No        | Public spend key. If publicSpendKey was specified, RPC Wallet creates view address                                     | string  |
+| Argument            | Mandatory | Description                                                                                                        | Format |
+|---------------------|-----------|--------------------------------------------------------------------------------------------------------------------|--------|
+| **privateSpendKey** | No        | Private spend key. If `privateSpendKey` a wallet address is created with that key, effectively importing a wallet. | string |
+| **publicSpendKey**  | No        | Public spend key. If `publicSpendKey` was specified, RPC Wallet creates view address                               | string |
 
-
-### Response Format:
+### Response Format
 
 JSON-RPC
-```javascript
+
+```json
 {
-    "jsonrpc": "2.0",
-    "result": {
-        "address": "ccx7L59nUL2jWiyGwfrj......fV9ZZvkAu8j2efKjZzA"
-    }
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "address": "ccx7Sh1w3q9jmrzw3XkKPRBa4ZB8mxp5rH4Rm4cWJgDYNNahMKoEuYxgTfHaWbAYRPdUhEXXEeKeEG7okKGHA8CZ3onHF7W6gc"
+  }
 }
 ```
 
 Response Details:
 
-| Argument | Description     | Format |
-|----------|-----------------|--------|
-| address  | Created address | string | 
+| Argument    | Description     | Format |
+|-------------|-----------------|--------|
+| **address** | Created address | string |
 
-### Possible Errors:
+### Possible Errors
+
 - _Parse error_ - Incorrect formatting, JSON, or quotation marks used.
