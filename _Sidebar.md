@@ -3,26 +3,26 @@
     - [Getting Started](Getting-Started)
     - [RPC Wallet API](RPC-Wallet-API)
 - **General Methods**
-    -  [reset](reset)
-    -  [save](save)
-    -  [getStatus](getStatus)
-    -  [getBalance](getBalance)
+    - [reset](reset)
+    - [save](save)
+    - [getStatus](getStatus)
+    - [getBalance](getBalance)
 - **Private Key Methods**
-    -  [getViewKey](getViewKey)
-    -  [getSpendKeys](getSpendKeys)
--  **Wallet Address Methods**
-    -  [getAddresses](getAddresses)
-    -  [createAddress](createAddress)
-    -  [deleteAddress](deleteAddress)
--  **Deposit Methods**
-    -  [createDeposit](createDeposit)
-    -  [getDeposit](getDeposit)
--  **Transaction Methods**
-    -  [getTransaction](getTransaction)
-    -  [getTransactions](getTransactions)
-    -  [getTransactionHashes](getTransactionHashes)
-    -  [getUnconfirmedTransactionHashes](getUnconfirmedTransactionHashes)
-    -  [sendTransaction](sendTransaction)
-    -  [estimateFusion](estimateFusion)
-    -  [sendFusionTransaction](sendFusionTransaction)
-    -  [getBlockHashes](getBlockHashes)
+    - [getViewKey](getViewKey)
+    - [getSpendKeys](getSpendKeys)
+- **Wallet Address Methods**
+    - [getAddresses](getAddresses)
+    - [createAddress](createAddress)
+    - [deleteAddress](deleteAddress)
+- **Deposit Methods**
+    - [createDeposit](createDeposit)
+    - [getDeposit](getDeposit)
+- **Transaction Methods**
+    - [getTransaction](getTransaction)
+    - [getTransactions](getTransactions)
+    - [getTransactionHashes](getTransactionHashes)
+    - [getUnconfirmedTransactionHashes](getUnconfirmedTransactionHashes)
+    - [sendTransaction](sendTransaction)
+    - [estimateFusion](estimateFusion)
+    - [sendFusionTransaction](sendFusionTransaction)
+    - [getBlockHashes](getBlockHashes)
