@@ -14,6 +14,8 @@
     - [getAddresses](getAddresses)
     - [createAddress](createAddress)
     - [deleteAddress](deleteAddress)
+    - [createIntegrated](createIntegrated)
+    - [splitIntegrated](splitIntegrated)
 - **Deposit Methods**
     - [createDeposit](createDeposit)
     - [sendDeposit](sendDeposit)
