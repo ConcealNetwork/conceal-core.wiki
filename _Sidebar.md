@@ -30,3 +30,6 @@
     - [estimateFusion](estimateFusion)
     - [sendFusionTransaction](sendFusionTransaction)
     - [getBlockHashes](getBlockHashes)
+- **Wallet Export Methods**
+    - [exportWallet](exportWallet)
+    - [exportWalletKeys](exportWalletKeys)
