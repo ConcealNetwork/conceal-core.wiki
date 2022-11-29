@@ -31,6 +31,11 @@
     - [estimateFusion](estimateFusion)
     - [sendFusionTransaction](sendFusionTransaction)
     - [getBlockHashes](getBlockHashes)
+- **Delayed Transaction Methods**
+    - [createDelayedTransaction](createDelayedTransaction.md)
+    - [sendDelayedTransaction](sendDelayedTransaction.md)
+    - [getDelayedTransactionHashes](getDelayedTransactionHashes.md)
+    - [deleteDelayedTransaction](deleteDelayedTransaction.md)
 - **Wallet Export Methods**
     - [exportWallet](exportWallet)
     - [exportWalletKeys](exportWalletKeys)
