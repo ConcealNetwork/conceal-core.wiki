@@ -13,6 +13,7 @@
 - **Wallet Address Methods**
     - [getAddresses](getAddresses)
     - [createAddress](createAddress)
+    - [createAddressList](createAddressList)
     - [deleteAddress](deleteAddress)
     - [createIntegrated](createIntegrated)
     - [splitIntegrated](splitIntegrated)
