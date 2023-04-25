@@ -1,5 +1,5 @@
-The **exportWallet** method exports the wallet into a new file. The exported wallet is stored in the same folder as the
-running wallet.
+The **exportWalletKeys** method exports the keys of the wallet into a new file. The exported wallet is stored in the
+same folder as the running wallet.
 
 ### Request Format
 
@@ -8,10 +8,10 @@ JSON-RPC
 ```json
 {
   "jsonrpc": "2.0",
-  "id": 25,
-  "method": "exportWallet",
+  "id": 26,
+  "method": "exportWalletKeys",
   "params": {
-    "exportFilename": "exported.wallet"
+    "exportFilename": "exportedKeys.wallet"
   }
 }
 ```
@@ -29,7 +29,7 @@ JSON-RPC
 ```json
 {
   "jsonrpc": "2.0",
-  "id": 25,
+  "id": 26,
   "result": {}
 }
 ```
