@@ -27,7 +27,7 @@ currency. [This guide](Security) will go through some basic security measures ev
 **Q: I get `Transaction size is too big, please optimize your wallet` or `Transaction is too big` errors, what should I
 do?**
 
-A: Often, this is because of a lot of small incoming transactions. With the command line Concealwallet, you can optimize
+A: Often, this is because of a lot of small incoming transactions. With the command line conceal-wallet, you can optimize
 your wallet to send larger transactions or a single big transaction. See
 this [guide on wallet optimization](Wallet-Optimization). Service providers using the RPC Wallet, should look at the
 guide on [Fusion Transactions](Fusion-Transactions).
@@ -38,3 +38,6 @@ issue?**
 A: This is commonly caused by trying to send funds before wallet synchronization is complete. Check the bottom left-hand
 corner of the wallet to ensure that it is synchronized. If you see a message that says 'synchronizing' or 'last block
 received xxx hours ago', then your wallet is not synchronized with the network.
+
+---
+> **Note:** Binary names `conceald`, `concealwallet`, `walletd`, and `optimizer` are legacy naming used before Conceal Core version **6.7.6**. From **6.7.6** onward use `conceal-daemon`, `conceal-wallet`, `conceal-walletd`, and `conceal-optimizer`.

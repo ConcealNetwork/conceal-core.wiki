@@ -1,13 +1,13 @@
 ## Generate a new wallet container
 
-To start using the RPC wallet ('walletd'/service wallet), first generate a wallet container. The container file is the
+To start using the RPC wallet ('conceal-walletd'/service wallet), first generate a wallet container. The container file is the
 file that stores all data required to run your service. It contains user addresses and private keys required to operate
 them. Make sure to back up this file regularly.
 
 To generate a new container, run the following command:
 
 ```shell
-./walletd --container-file=**your-container** --container-password=**your-password** --generate-container
+./conceal-walletd --container-file=**your-container** --container-password=**your-password** --generate-container
 ```
 
 **your-container** is the container file name and the path to it (relative or absolute); the path is optional in this
@@ -42,10 +42,10 @@ The default Conceal daemon RPC port is 16000.
 Use the following command to start Conceal RPC Wallet with a remote connection:
 
 ```shell
-./walletd --container-file=**your-container** --container-password=**your-password** --daemon-address=<remote_ip> --daemon-port=16000
+./conceal-walletd --container-file=**your-container** --container-password=**your-password** --daemon-address=<remote_ip> --daemon-port=16000
 ```
 
-Note: Conceal daemon (conceald) should be running and synchronized when starting the RPC wallet in a remote connection
+Note: Conceal daemon (conceal-daemon) should be running and synchronized when starting the RPC wallet in a remote connection
 mode.
 
 Note: Conceal RPC Wallet will still provide some functionality even if the daemon server fails. For example, you will be
@@ -61,7 +61,7 @@ for infrastructure maintenance. However, for high-performance requirements, plea
 Use the following command to start the Conceal RPC Wallet with an in-process node:
 
 ```shell
-./walletd --container-file=**your-container** --container-password=**your-password** --local
+./conceal-walletd --container-file=**your-container** --container-password=**your-password** --local
 ```
 
 ### Configuration
@@ -70,13 +70,13 @@ To configure RPC wallet you can use both command line and config file. Config fi
 only once and use "--config" option further. The command below launches Conceal RPC Wallet with a specific config file:
 
 ```shell
-./walletd --config=/myconfig.conf
+./conceal-walletd --config=/myconfig.conf
 ```
 
 To get help on available options run:
 
 ```shell
-./walletd -h
+./conceal-walletd -h
 ```
 
 Please note, Conceal RPC Wallet config file may consist only of these options:
@@ -91,11 +91,11 @@ Which port to bind Conceal RPC Wallet to. Default value is 8070
 bind-port = 8071
 
 daemon-address
-Conceal daemon (Conceald) address for remote daemon connection infrastructure
+Conceal daemon (conceal-daemon) address for remote daemon connection infrastructure
 daemon-address = 127.0.0.1
  
 daemon-port
-Conceal daemon (Conceald) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
+Conceal daemon (conceal-daemon) port for remote daemon connection infrastructure. Default Conceal daemon ports are 32347 and 8081
 daemon-port = 32347
 
 container-file
@@ -107,7 +107,9 @@ container-password
 container-password = mypassword
  
 log-file
-A name of the log file that you want to use for logging. Default is walletd.log
+Override for the log file. Default is <data dir>/conceal-walletd.log. <data dir> is ~/.conceal,
+%APPDATA%\conceal, or ~/Library/Application Support/conceal (append /testnet under --testnet;
+--data-dir when set). A path is used as given; a bare file name is placed in the data directory.
 log-file = mylog.log
  
 server-root
@@ -135,15 +137,16 @@ bind-port = 8070
 You may specify Conceal config directly through console arguments. Here's the same example as above in console:
 
 ```shell
-./walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070
+./conceal-walletd --container-file=**your-container** --container-password=**your-password** --daemon-port=16000 --bind-port=8070
 ```
 
 Note: config file's path is relative to the current working directory, not server root.
 
 **Note: options "container-file" and "container-password" should ALWAYS be set (in either command line or config file
 mode).**
-**Note: "container-file" and "log-file" options are relative to "server-root". "server-root" default is the current
-working directory.**
+**Note: "container-file" is relative to "server-root". "server-root" default is the current working
+directory. "log-file" overrides `<data dir>/conceal-walletd.log`; a path is used as given and a bare file
+name is placed in the data directory.**
 
 ## Run the Conceal RPC Wallet
 
@@ -161,7 +164,7 @@ Conceal RPC wallet starts in console mode by default.
 To start RPC wallet as daemon just set "--daemon" (or short "-d") option.
 
 ```shell
-./walletd --container-file=mycontainer --container-password=mypassword --daemon
+./conceal-walletd --container-file=mycontainer --container-password=mypassword --daemon
 ```
 
 Note: it's a common practice for daemons to set server root directory.
@@ -180,7 +183,7 @@ you set server root you can use relative paths (relative to your server root);
 Register your Conceal RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
 
 ```shell
-walletd.exe --register-service
+conceal-walletd.exe --register-service
 ```
 
 After you see the message about successful service registration you can run it in your Services panel.
@@ -191,11 +194,14 @@ If you want to delete RPC wallet you have to unregister Windows service first (i
 an ADMINISTRATOR:
 
 ```shell
-walletd.exe --unregister-service
+conceal-walletd.exe --unregister-service
 ```
 
 ### Conceal RPC Wallet JSON RPC API
 
 Conceal RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more.
-Detailed description for every Conceal RPC Wallet API method can be found here: 
+Detailed description for every Conceal RPC Wallet API method can be found here:
+
+---
+> **Note:** Binary names `conceald`, `concealwallet`, `walletd`, and `optimizer` are legacy naming used before Conceal Core version **6.7.6**. From **6.7.6** onward use `conceal-daemon`, `conceal-wallet`, `conceal-walletd`, and `conceal-optimizer`.
 

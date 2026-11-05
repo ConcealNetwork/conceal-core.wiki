@@ -45,4 +45,7 @@ Total outputs: 396
 Total optimization rounds: 3
 ```
 
-**Always use the latest version of concealwallet**
+**Always use the latest version of conceal-wallet**
+
+---
+> **Note:** Binary names `conceald`, `concealwallet`, `walletd`, and `optimizer` are legacy naming used before Conceal Core version **6.7.6**. From **6.7.6** onward use `conceal-daemon`, `conceal-wallet`, `conceal-walletd`, and `conceal-optimizer`.

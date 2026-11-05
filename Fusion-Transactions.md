@@ -2,7 +2,7 @@ A common issue for any service provider is the **“Transaction is too big”** 
 The Cryptonote protocol uses denominations when sending funds and as a result after a lot of incoming transactions, that
 wallet address can up with hundreds, or even thousands of small outputs.
 
-The solution, for anyone that uses our RPC Wallet, **walletd**, is to use fusion transactions to consolidate all the
+The solution, for anyone that uses our RPC Wallet, **conceal-walletd**, is to use fusion transactions to consolidate all the
 smallest outputs, so that users can send larger amounts. The more outputs you have, the more fusion transactions you
 will need to do.
 Fusion transactions use a threshold value to determine how many outputs to fuse. Always use atomic units for the
@@ -152,3 +152,6 @@ keys for that wallet and use the CLI or GUI wallets to run multiple optimization
 
 For instructions on getting started with your RPC wallet please follow [this guide](Getting-Started).
 Visit our [RPC Wallet API](Getting-Started.md) page for a listing of support API calls.
+
+---
+> **Note:** Binary names `conceald`, `concealwallet`, `walletd`, and `optimizer` are legacy naming used before Conceal Core version **6.7.6**. From **6.7.6** onward use `conceal-daemon`, `conceal-wallet`, `conceal-walletd`, and `conceal-optimizer`.
